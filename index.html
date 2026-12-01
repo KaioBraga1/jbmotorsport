@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-page="home">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#11151C">
+
+<title>JB Motorsport — Chicote Sob Medida e Calibração de Injeção Programável</title>
+<meta name="description" content="Chicote automotivo sob medida, instalação e calibração de injeção programável para carros preparados de rua, pista e competição. Trabalhamos com FuelTech, Link ECU, Haltech, MaxxECU, ECUMaster e ACES EFI. Fale direto no WhatsApp.">
+<meta name="keywords" content="chicote automotivo sob medida, chicote de injeção programável, calibração de injeção, mapeamento de injeção eletrônica, preparação eletrônica automotiva, instalação de injeção programável, FuelTech, Link ECU, Haltech, MaxxECU, ECUMaster, ACES EFI, motor swap, dinamômetro, carros preparados">
+<meta name="author" content="JB Motorsport">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://jbmotorsport.com.br/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="JB Motorsport">
+<meta property="og:title" content="JB Motorsport — Chicote Sob Medida e Calibração de Injeção Programável">
+<meta property="og:description" content="Chicotes sob medida, instalação e calibração de injeção programável para carros preparados de rua, pista e competição.">
+<meta property="og:url" content="https://jbmotorsport.com.br/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css?v=2">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "@id": "https://jbmotorsport.com.br/#oficina",
+  "name": "JB Motorsport",
+  "alternateName": "JB Motorsport — Calibração & Preparação",
+  "description": "Oficina especializada em preparação eletrônica automotiva: chicote sob medida, instalação e calibração de injeção programável para carros preparados de rua, pista e competição.",
+  "url": "https://jbmotorsport.com.br/",
+  "telephone": "+5511999999999",
+  "email": "contato@jbmotorsport.com.br",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Exemplo, 000 — Bairro",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "postalCode": "00000-000",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
+  ],
+  "areaServed": { "@type": "Country", "name": "Brasil" },
+  "knowsAbout": ["chicote automotivo sob medida","injeção programável","calibração de injeção","mapeamento eletrônico","motor swap","dinamômetro"],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Chicote automotivo sob medida" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Calibração de injeção programável" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalação de injeção programável" } }
+  ]
+}
+</script>
+
+<style>
+  /* ---------- HERO ---------- */
+  .hero{display:flex;flex-direction:column;height:calc(100dvh - var(--nav-h));min-height:540px;max-height:1020px;}
+  #heroStage{position:relative;flex:1;min-height:0;display:grid;grid-template-rows:auto 1fr auto;
+    grid-template-columns:minmax(0,1fr);overflow:hidden;background:#12161D;}
+  #heroStage > *{min-width:0;}
+  #heroStage::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(ellipse 1100px 620px at 50% 4%, rgba(30,111,255,0.09), transparent 66%);}
+  #mapCanvas{grid-area:1/1/4/2;width:100%;height:100%;display:block;z-index:1;cursor:crosshair;touch-action:pan-y;}
+
+  .hero-top{grid-area:1/1/2/2;z-index:5;padding:18px 20px 10px;display:flex;flex-direction:column;
+    gap:16px;align-items:flex-start;pointer-events:none;}
+  .hero-top > *{pointer-events:auto;}
+  .hero-bottom{grid-area:3/1/4/2;z-index:5;padding:10px 20px 18px;display:flex;align-items:flex-end;
+    justify-content:space-between;gap:16px;pointer-events:none;}
+  .hero-bottom > *{pointer-events:auto;}
+
+  .panel-title{max-width:440px;}
+  .panel-title .k1{font-size:10px;color:var(--blue);letter-spacing:0.14em;text-transform:uppercase;font-weight:500;}
+  .panel-title h1{font-size:clamp(27px,7vw,34px);margin-top:7px;line-height:1.02;}
+  .panel-title .k2{font-size:13px;color:var(--gray);margin-top:10px;max-width:330px;line-height:1.6;}
+  .panel-title .k2 strong{color:var(--silver);font-weight:500;}
+
+  .cta-fixed{transition:transform .15s ease-out;}
+
+  .readout{background:rgba(17,21,28,0.74);backdrop-filter:blur(6px);border:1px solid var(--line);
+    padding:11px 15px;min-width:168px;border-radius:3px;}
+  .readout .rt{font-size:9.5px;color:var(--gray);letter-spacing:0.1em;margin-bottom:8px;}
+  .readout .row{display:flex;justify-content:space-between;gap:18px;font-size:12px;padding:2px 0;}
+  .readout .row .k{color:var(--gray);}
+  .readout .row .v{color:var(--white);}
+  .readout .row .v.blue{color:var(--blue);}
+  .readout .row .v.amber{color:var(--amber);}
+  .hero-cue{display:none;font-size:10px;color:var(--gray);letter-spacing:0.08em;padding-bottom:6px;}
+
+  .toast{grid-area:1/1/4/2;align-self:end;justify-self:center;z-index:20;margin-bottom:118px;
+    background:rgba(17,21,28,0.95);border:1px solid var(--line);border-left:3px solid var(--blue);
+    padding:13px 17px;display:flex;align-items:center;gap:16px;max-width:520px;width:calc(100% - 40px);
+    opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .35s ease, transform .35s ease;border-radius:0 3px 3px 0;}
+  .toast.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+  .toast p{font-size:13px;color:var(--white);line-height:1.4;}
+  .toast .tcta{white-space:nowrap;background:var(--amber);color:#1a1204;font-size:12px;font-weight:700;
+    padding:9px 14px;border-radius:2px;}
+
+  @media(min-width:768px){
+    .hero-top{flex-direction:row;align-items:flex-start;justify-content:space-between;padding:26px 28px 12px;}
+    .hero-bottom{padding:12px 28px 22px;}
+    .hero-cue{display:block;}
+    .panel-title .k1{font-size:11px;}
+  }
+  @media(max-width:640px){
+    .toast{margin-bottom:104px;padding:12px 14px;gap:12px;flex-direction:column;align-items:flex-start;}
+    .toast .tcta{align-self:stretch;text-align:center;}
+    .readout{padding:9px 13px;min-width:0;}
+    .readout .row{gap:14px;font-size:11.5px;}
+    .cta-fixed{width:100%;}
+  }
+
+  /* ---------- loader ---------- */
+  #bootLoader{position:fixed;inset:0;z-index:9999;background:var(--void);display:flex;align-items:center;
+    justify-content:center;transition:opacity .5s ease;}
+  .boot-gauge{position:relative;width:100px;height:100px;}
+  .boot-gauge svg{width:100%;height:100%;}
+  #bootArc{transition:stroke-dashoffset .9s cubic-bezier(0.65,0,0.35,1);}
+  .boot-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    font-family:var(--font-display);font-style:italic;font-weight:800;font-size:20px;color:#fff;}
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important;}</style></noscript>
+</head>
+<body>
+
+<div id="bootLoader" aria-hidden="true">
+  <div class="boot-gauge">
+    <svg viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="52" stroke="rgba(255,255,255,0.08)" stroke-width="4" fill="none"/>
+      <circle id="bootArc" cx="60" cy="60" r="52" stroke="#1E6FFF" stroke-width="4" fill="none" stroke-linecap="round"
+        stroke-dasharray="327" stroke-dashoffset="327" transform="rotate(-90 60 60)"/>
+    </svg>
+    <div class="boot-label">JB</div>
+  </div>
+</div>
+
+<!--#NAV#-->
+<a class="sr-only" href="#conteudo" data-i18n="nav.skip">Pular para o conteúdo</a>
+<nav class="site-nav">
+  <a href="index.html" class="brand" aria-label="JB Motorsport — página inicial" data-i18n-attr="aria-label:nav.homeAria">
+    <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
+    <div class="brand-text">
+      <span class="brand-jb">JB Motorsport</span>
+      <span class="brand-sub" data-i18n="brand.slogan">CAR SWAP ENGINEERING</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html" class="active" aria-current="page" data-i18n="nav.home">Home</a>
+    <a href="projetos.html" data-i18n="nav.projetos">Projetos</a>
+    <a href="servicos.html" data-i18n="nav.servicos">Serviços</a>
+    <a href="monte-seu-projeto.html" data-i18n="nav.monte">Monte seu Projeto</a>
+    <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+    <a href="contato.html" data-i18n="nav.contato">Contato</a>
+  </div>
+  <div class="nav-right">
+    <div class="lang-toggle" role="group" aria-label="Idioma" data-i18n-attr="aria-label:nav.langAria"><button type="button" data-lang="pt">PT</button><span aria-hidden="true">/</span><button type="button" data-lang="en">EN</button></div>
+    <a href="#" class="whats-btn" data-wa=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span data-i18n="nav.whatsapp">Falar no WhatsApp</span></a>
+    <button class="nav-burger" id="burgerBtn" aria-label="Abrir menu" data-i18n-attr="aria-label:nav.openMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mm-head">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
+      <div class="brand-text"><span class="brand-jb">JB Motorsport</span></div>
+    </div>
+    <button class="close-btn" id="closeMenu" aria-label="Fechar menu" data-i18n-attr="aria-label:nav.closeMenu">&times;</button>
+  </div>
+  <a class="mm-link" href="index.html"><span class="mm-t" data-i18n="nav.home">Home</span><span>01</span></a>
+  <a class="mm-link" href="projetos.html"><span class="mm-t" data-i18n="nav.projetos">Projetos</span><span>02</span></a>
+  <a class="mm-link" href="servicos.html"><span class="mm-t" data-i18n="nav.servicos">Serviços</span><span>03</span></a>
+  <a class="mm-link" href="monte-seu-projeto.html"><span class="mm-t" data-i18n="nav.monte">Monte seu Projeto</span><span>04</span></a>
+  <a class="mm-link" href="faq.html"><span class="mm-t" data-i18n="nav.faq">FAQ</span><span>05</span></a>
+  <a class="mm-link" href="contato.html"><span class="mm-t" data-i18n="nav.contato">Contato</span><span>06</span></a>
+  <div class="mm-foot">
+    <a href="#" class="btn btn-wa" data-wa=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span data-i18n="nav.whatsapp">Falar no WhatsApp</span></a>
+    <div class="mm-contact">
+      <a href="#" data-href="tel" data-site="telefone">(11) 99999-9999</a><br>
+      <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a><br>
+      <span data-site="cidadeUf">São Paulo — SP</span>
+    </div>
+  </div>
+</div>
+<!--#/NAV#-->
+
+<main id="conteudo">
+
+<section class="hero">
+  <div id="heroStage">
+    <canvas id="mapCanvas" aria-label="Mapa de ignição 3D interativo — avanço por RPM e carga" data-i18n-attr="aria-label:home.hero.canvasAria" role="img"></canvas>
+
+    <div class="hero-top">
+      <div class="panel-title">
+        <div class="k1 mono" data-i18n="home.01-um-mapa.01-ign-main-mapa">IGN MAIN — MAPA DE AVANÇO</div>
+        <h1 data-i18n="home.01-um-mapa.02-um-mapa-semburacos">Um mapa sem<br>buracos, ponto a ponto</h1>
+        <p class="k2" data-i18n="home.01-um-mapa.03-chicote-sob-medida">Chicote sob medida, instalação e <strong>calibração de injeção programável</strong> para carros preparados de rua, pista e competição.</p>
+      </div>
+      <a href="monte-seu-projeto.html" class="btn btn-primary cta-fixed" id="ctaBtn" data-i18n="home.01-um-mapa.04-monte-seu-projeto">Monte seu Projeto →</a>
+    </div>
+
+    <div class="hero-bottom">
+      <div class="readout mono">
+        <div class="rt">IGN MAIN ( °BTDC )</div>
+        <div class="row"><span class="k">TABLE</span><span class="v" id="vTable">—</span></div>
+        <div class="row"><span class="k">RPM</span><span class="v blue" id="vRpm">—</span></div>
+        <div class="row"><span class="k">LOAD</span><span class="v amber" id="vLoad">—</span></div>
+      </div>
+      <div class="hero-cue mono" data-i18n="home.01-um-mapa.05-passe-o-cursor">Passe o cursor ou toque no mapa</div>
+    </div>
+
+    <div class="toast" id="toast">
+      <p id="toastText"></p>
+      <a class="tcta" href="monte-seu-projeto.html" data-i18n="home.01-um-mapa.04-monte-seu-projeto">Monte seu Projeto →</a>
+    </div>
+  </div>
+
+  <div class="marquee-wrap">
+    <span class="marquee-label mono" data-i18n="home.01-um-mapa.06-trabalhamos-com"><span class="dot"></span><span>TRABALHAMOS COM</span></span>
+    <div class="marquee" id="marquee"></div>
+  </div>
+</section>
+
+<!-- ===================== O QUE FAZEMOS ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker" data-i18n="home.02-da-bancada.01-preparacao-eletronica-automotiva">Preparação eletrônica automotiva</div>
+      <h2 data-i18n="home.02-da-bancada.02-da-bancada-ao">Da bancada ao motor<br>rodando redondo</h2>
+      <p class="lead" data-i18n="home.02-da-bancada.03-a-jb-motorsport">A JB Motorsport é especializada em <strong>chicote automotivo sob medida</strong>, instalação e calibração de injeção programável. Cada projeto sai daqui com fiação documentada e mapa acertado ponto a ponto — não com ajuste genérico copiado de outro carro.</p>
+    </div>
+
+    <div class="grid-3 mt-40">
+      <article class="card reveal">
+        <div class="icon-sq"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></div>
+        <h3 style="margin-top:16px;" data-i18n="home.02-da-bancada.04-chicote-sob-medida">Chicote sob medida</h3>
+        <p data-i18n="home.02-da-bancada.05-construido-fio-a">Construído fio a fio para a sua configuração exata de motor, sensores e ECU. Fio Tefzel/TXL, conectores Deutsch, proteção DR-25 e cada via identificada.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon-sq"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3 style="margin-top:16px;" data-i18n="home.02-da-bancada.06-calibracao-de-injecao">Calibração de injeção</h3>
+        <p data-i18n="home.02-da-bancada.07-mapeamento-de-ignicao">Mapeamento de ignição e combustível ajustado em dinamômetro, com log de validação. FuelTech, Link ECU, Haltech, MaxxECU, ECUMaster e ACES EFI.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon-sq"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5z"/><path d="M12 22V12M3 7l9 5 9-5"/></svg></div>
+        <h3 style="margin-top:16px;" data-i18n="home.02-da-bancada.08-cambio-zf8hp">Câmbio ZF8HP</h3>
+        <p data-i18n="home.02-da-bancada.09-trabalhamos-exclusivamente-com">Trabalhamos exclusivamente com controles standalone para o ZF8HP — Turbolamik, MaxxECU, CAN TCU e FuelTech. Integração total ao mapa de motor.</p>
+      </article>
+    </div>
+
+    <div class="grid-4 mt-32">
+      <div class="stat reveal"><div class="sv">100%</div><div class="sl" data-i18n="home.02-da-bancada.10-dos-chicotes-entregues">dos chicotes entregues com diagrama as-built</div></div>
+      <div class="stat reveal"><div class="sv">8+</div><div class="sl" data-i18n="home.02-da-bancada.11-plataformas-de-injecao">plataformas de injeção programável atendidas</div></div>
+      <div class="stat reveal"><div class="sv" data-i18n="home.02-da-bancada.12-dyno">Dyno</div><div class="sl" data-i18n="home.02-da-bancada.13-acerto-validado-em">acerto validado em dinamômetro, não no “ouvido”</div></div>
+      <div class="stat reveal"><div class="sv" data-i18n="home.02-da-bancada.14-br">BR</div><div class="sl" data-i18n="home.02-da-bancada.15-atendemos-clientes-de">atendemos clientes de outras cidades e estados</div></div>
+    </div>
+
+    <div class="center mt-40"><a href="servicos.html" class="btn btn-ghost" data-i18n="home.02-da-bancada.16-ver-todos-os">Ver todos os serviços →</a></div>
+  </div>
+</section>
+
+<!-- ===================== INSTALADOR OFICIAL =====================
+     Os textos desta seção estão em content/pt.js e en.js (chaves home.installers.*).
+     As MARCAS (cards) estão em content/brands.js -> installers. -->
+<section class="section section-alt" id="instalador-oficial">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker" data-i18n="home.installers.kicker">Instalador oficial</div>
+      <h2 data-i18n="home.installers.title">Instalador oficial das principais<br>injeções programáveis</h2>
+      <p class="lead" data-i18n="home.installers.lead">A JB Motorsport atua como instaladora oficial das marcas abaixo: instalação, configuração e calibração feitas por quem trabalha com cada plataforma todo dia.</p>
+    </div>
+
+    <!-- cards gerados por js/installers.js a partir de content/brands.js -->
+    <div class="installer-grid mt-40" id="installerGrid"></div>
+
+    <p class="installer-note" data-i18n="home.installers.note">Não achou a marca da sua ECU? Pergunte — a lista cresce e muitas plataformas atendemos sob consulta.</p>
+    <div class="btn-row">
+      <a href="#" class="btn btn-wa" data-wa="Olá! Vi que vocês são instaladores oficiais e quero saber sobre a injeção programável para o meu carro: " data-i18n-wa="home.installers.ctaMsg">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>
+        <span data-i18n="home.installers.cta">Perguntar sobre a minha ECU →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJETOS EM DESTAQUE ===================== -->
+<style>
+  .proj-teaser{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px;}
+  .proj-teaser-card{border-radius:4px;overflow:hidden;background:var(--card);}
+  .proj-teaser-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 55%;display:block;background:var(--panel);}
+  .proj-teaser-card .pti{padding:12px 14px;display:flex;align-items:center;justify-content:space-between;}
+  .proj-teaser-card .pti h3{font-size:14px;font-style:italic;margin:0;}
+  .proj-teaser-card .pti span{font-size:9px;letter-spacing:0.1em;color:var(--blue);text-transform:uppercase;}
+  @media(max-width:640px){.proj-teaser{grid-template-columns:1fr;}}
+  @media(min-width:641px) and (max-width:900px){.proj-teaser{grid-template-columns:repeat(2,1fr);}}
+</style>
+<section class="section">
+  <div class="wrap">
+    <div class="reveal" style="display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+      <div>
+        <div class="kicker" data-i18n="home.03-conheca-nossos.01-builds-recentes">Builds recentes</div>
+        <h2 style="margin-bottom:0;" data-i18n="home.03-conheca-nossos.02-conheca-nossos-projetos">Conheça nossos projetos</h2>
+      </div>
+      <a href="projetos.html" class="btn btn-ghost" style="flex-shrink:0;" data-i18n="home.03-conheca-nossos.03-ver-todos">Ver todos →</a>
+    </div>
+    <div class="proj-teaser reveal">
+      <article class="proj-teaser-card">
+        <img src="img/projetos/supra.jpg" alt="Toyota GR Supra" loading="lazy">
+        <div class="pti"><h3 data-i18n="home.03-conheca-nossos.04-toyota-gr-supra">Toyota GR Supra</h3><span data-i18n="home.03-conheca-nossos.05-chicote">Chicote</span></div>
+      </article>
+      <article class="proj-teaser-card">
+        <img src="img/projetos/fiat147.jpg" alt="Fiat 147" loading="lazy">
+        <div class="pti"><h3 data-i18n="home.03-conheca-nossos.08-fiat-147">Fiat 147</h3><span data-i18n="home.02-da-bancada.12-dyno">Dyno</span></div>
+      </article>
+      <article class="proj-teaser-card">
+        <img src="img/projetos/civic.jpg" alt="Honda Civic" loading="lazy">
+        <div class="pti"><h3 data-i18n="home.03-conheca-nossos.09-honda-civic">Honda Civic</h3><span data-i18n="home.03-conheca-nossos.07-street">Street</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA FINAL ===================== -->
+<section class="section-tight">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div style="max-width:480px;">
+        <h2 data-i18n="home.04-seu-carro.01-seu-carro-pode">Seu carro pode ser<br>o próximo da bancada</h2>
+        <p class="lead" data-i18n="home.04-seu-carro.02-manda-o-que">Manda o que você tem hoje e onde quer chegar. A gente te diz o caminho — sem enrolação e sem formulário.</p>
+      </div>
+      <a href="#" class="btn btn-wa btn-lg" data-wa="">
+        <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span data-i18n="home.04-seu-carro.03-falar-no-whatsapp">Falar no WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!--#FOOTER#-->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+
+      <div class="footer-col">
+        <a href="index.html" class="brand" style="margin-bottom:14px;">
+          <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
+          <div class="brand-text">
+            <span class="brand-jb">JB Motorsport</span>
+            <span class="brand-sub" data-i18n="brand.slogan">CAR SWAP ENGINEERING</span>
+          </div>
+        </a>
+        <p data-i18n="footer.about">Preparação eletrônica automotiva: chicote sob medida, instalação e calibração de injeção programável para carros preparados de rua, pista e competição.</p>
+        <p class="tagline" style="margin-top:14px;" data-i18n="footer.brandsLine">FUELTECH · MAXXECU · ECUMASTER · ACES EFI · MOTEC · BOSCH · AEM · INJEPRO · OCTANE · IGNITRON</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.h.nav">Navegação</h4>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="projetos.html" data-i18n="nav.projetos">Projetos</a>
+        <a href="servicos.html" data-i18n="nav.servicos">Serviços</a>
+        <a href="monte-seu-projeto.html" data-i18n="nav.monte">Monte seu Projeto</a>
+        <a href="faq.html" data-i18n="footer.faq">Perguntas frequentes</a>
+        <a href="contato.html" data-i18n="nav.contato">Contato</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.h.services">Serviços</h4>
+        <a href="servicos.html" data-i18n="footer.s1">Chicote sob medida</a>
+        <a href="servicos.html" data-i18n="footer.s2">Calibração de injeção</a>
+        <a href="servicos.html" data-i18n="footer.s3">Instalação de injeção programável</a>
+        <a href="servicos.html" data-i18n="footer.s4">Diagnóstico elétrico</a>
+        <a href="servicos.html" data-i18n="footer.s5">Dinamômetro</a>
+        <a href="servicos.html" data-i18n="footer.s6">Consultoria técnica</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.h.contact">Contato</h4>
+        <a href="#" data-wa=""><span data-i18n="footer.waLabel">WhatsApp ·</span> <span data-site="telefone">(11) 99999-9999</span></a>
+        <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a>
+        <a href="#" data-href="maps"><span data-site="endereco">Rua Exemplo, 000</span></a>
+        <a href="#" data-href="maps"><span data-site="cidadeUf">São Paulo — SP</span></a>
+        <a href="#" data-href="instagram">Instagram</a>
+        <p style="margin-top:12px;font-size:12px;" data-i18n="footer.hours">Seg a sex 08h–18h · Sáb 08h–12h<br>Atendimento em bancada com agendamento.</p>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="yr">2026</span> <span data-i18n="footer.copyright">JB Motorsport — Preparação eletrônica de alta performance</span></span>
+      <span><span data-i18n="footer.bottomRight">Chicote sob medida · Injeção programável ·</span> <span data-site="cidadeUf">São Paulo — SP</span></span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="wa-float" data-wa="" aria-label="Falar no WhatsApp" data-i18n-attr="aria-label:nav.whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg></a>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<!--#/FOOTER#-->
+
+<!-- Textos e marcas editáveis: content/pt.js, content/en.js, content/brands.js -->
+<script src="content/pt.js?v=2"></script>
+<script src="content/en.js?v=2"></script>
+<script src="content/brands.js?v=2"></script>
+<script src="js/i18n.js?v=2"></script>
+<script src="js/site.js?v=2"></script>
+<script src="js/nav.js?v=2"></script>
+<script src="js/installers.js?v=2"></script>
+<script src="js/map.js?v=2"></script>
+</body>
+</html>
