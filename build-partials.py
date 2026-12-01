@@ -107,7 +107,7 @@ def nav(current):
   <div class="mm-foot">
     <a href="#" class="btn btn-wa" data-wa="">{WA_ICON}<span data-i18n="nav.whatsapp">{T("nav.whatsapp")}</span></a>
     <div class="mm-contact">
-      <a href="#" data-href="tel" data-site="telefone">(11) 99999-9999</a><br>
+      <a href="#" data-href="tel" data-site="telefone">(11) 93933-1390</a><br>
       <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a><br>
       <span data-site="cidadeUf">São Paulo — SP</span>
     </div>
@@ -155,7 +155,7 @@ def footer():
 
       <div class="footer-col">
         <h4 data-i18n="footer.h.contact">{T("footer.h.contact")}</h4>
-        <a href="#" data-wa=""><span data-i18n="footer.waLabel">{T("footer.waLabel")}</span> <span data-site="telefone">(11) 99999-9999</span></a>
+        <a href="#" data-wa=""><span data-i18n="footer.waLabel">{T("footer.waLabel")}</span> <span data-site="telefone">(11) 93933-1390</span></a>
         <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a>
         <a href="#" data-href="maps"><span data-site="endereco">Rua Exemplo, 000</span></a>
         <a href="#" data-href="maps"><span data-site="cidadeUf">São Paulo — SP</span></a>

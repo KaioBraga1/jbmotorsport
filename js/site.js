@@ -11,15 +11,15 @@
    ============================================================ */
 window.SITE = {
   /* número no formato internacional, só dígitos: 55 + DDD + número */
-  whatsapp: "5511999999999",
+  whatsapp: "5511939331390",
   /* como o telefone aparece escrito na tela */
-  telefoneExibicao: "(11) 99999-9999",
+  telefoneExibicao: "(11) 93933-1390",
   email: "contato@jbmotorsport.com.br",
   endereco: "Rua Exemplo, 000 — Bairro",
   cidade: "São Paulo",
   estado: "SP",
   cep: "00000-000",
-  instagram: "https://instagram.com/jbmotorsport"
+  instagram: "https://www.instagram.com/injecaodesprogramavel/"
   /* horários de atendimento e mensagem padrão do WhatsApp:
      chaves "site.hours" e "site.defaultMsg" em content/pt.js e en.js */
 };
