@@ -1,0 +1,13 @@
+# URLs limpas: /contato em vez de /contato.html
+RewriteEngine On
+
+# /index.html -> /
+RewriteRule ^index\.html$ / [R=301,L]
+
+# /pagina.html -> /pagina (301, mantém ?lang=...)
+RewriteCond %{THE_REQUEST} \s/+([^\s?]+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# /pagina -> serve pagina.html por dentro
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^./]+)$ $1.html [L]

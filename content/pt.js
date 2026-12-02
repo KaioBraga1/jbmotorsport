@@ -438,7 +438,7 @@ window.I18N.pt = {
   "faq.02-bloco.06-quanto-tempo-demora": "Quanto tempo demora um chicote sob medida?",
   "faq.02-bloco.07-prazos-e-valores": "Prazos e valores",
   "faq.02-bloco.08-depende-do-nivel": "Depende do nível do projeto: <b>Nível 01</b> (rua preparada) de 3 a 7 dias úteis; <b>Nível 02</b> (performance) de 7 a 15 dias; <b>Nível 03</b> (competição) de 15 a 30 dias; e o <b>Nível 04</b> (exclusivo) é orçado sob consulta.",
-  "faq.02-bloco.09-os-niveis-estao": "Os níveis estão detalhados em <a href=\"monte-seu-projeto.html\" class=\"link\">Monte seu Projeto</a>.",
+  "faq.02-bloco.09-os-niveis-estao": "Os níveis estão detalhados em <a href=\"/monte-seu-projeto\" class=\"link\">Monte seu Projeto</a>.",
   "faq.02-bloco.10-quanto-custa-um": "Quanto custa um chicote sob medida e a calibração?",
   "faq.02-bloco.11-nao-trabalhamos-com": "Não trabalhamos com tabela fechada: o valor depende da quantidade de vias, do estado da elétrica atual e do objetivo do carro. No primeiro contato você recebe a <b>faixa de investimento</b> do nível do seu projeto; o valor fechado sai depois da avaliação do veículo.",
   "faq.02-bloco.12-com-quais-ecus": "Com quais ECUs vocês trabalham?",
@@ -511,7 +511,7 @@ window.I18N.pt = {
   "contato.02-whatsapp.16-recebemos-clientes-de": "Recebemos clientes de outras cidades e estados. Nesse caso, alinhamos a data de entrada e a estadia do veículo antes de o carro sair.",
   "contato.02-whatsapp.17-abrir-no-google": "Abrir no Google Maps →",
   "contato.02-whatsapp.18-mapa-localizacao-da": "MAPA — LOCALIZAÇÃO DA OFICINA",
-  "contato.02-whatsapp.19-quer-adiantar-o": "<strong>Quer adiantar o atendimento?</strong> Passe antes pelo <a href=\"monte-seu-projeto.html\" class=\"link\">Monte seu Projeto</a>: lá você identifica o nível do seu projeto de chicote e injeção programável e já abre a conversa com o roteiro técnico pronto.",
+  "contato.02-whatsapp.19-quer-adiantar-o": "<strong>Quer adiantar o atendimento?</strong> Passe antes pelo <a href=\"/monte-seu-projeto\" class=\"link\">Monte seu Projeto</a>: lá você identifica o nível do seu projeto de chicote e injeção programável e já abre a conversa com o roteiro técnico pronto.",
 
   // --- bloco: chama-no
   "contato.03-chama-no.01-chama-no-whatsapp": "Chama no WhatsApp",

@@ -78,7 +78,7 @@ def nav(current):
         for i, (h, k) in enumerate(ORDER))
     return f'''<a class="sr-only" href="#conteudo" data-i18n="nav.skip">{T("nav.skip")}</a>
 <nav class="site-nav">
-  <a href="index.html" class="brand" aria-label="{T("nav.homeAria")}" data-i18n-attr="aria-label:nav.homeAria">
+  <a href="/" class="brand" aria-label="{T("nav.homeAria")}" data-i18n-attr="aria-label:nav.homeAria">
     <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
     <div class="brand-text">
       <span class="brand-jb">JB Motorsport</span>
@@ -122,7 +122,7 @@ def footer():
     <div class="footer-grid">
 
       <div class="footer-col">
-        <a href="index.html" class="brand" style="margin-bottom:14px;">
+        <a href="/" class="brand" style="margin-bottom:14px;">
           <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
           <div class="brand-text">
             <span class="brand-jb">JB Motorsport</span>
@@ -135,22 +135,22 @@ def footer():
 
       <div class="footer-col">
         <h4 data-i18n="footer.h.nav">{T("footer.h.nav")}</h4>
-        <a href="index.html" data-i18n="nav.home">{T("nav.home")}</a>
-        <a href="projetos.html" data-i18n="nav.projetos">{T("nav.projetos")}</a>
-        <a href="servicos.html" data-i18n="nav.servicos">{T("nav.servicos")}</a>
-        <a href="monte-seu-projeto.html" data-i18n="nav.monte">{T("nav.monte")}</a>
-        <a href="faq.html" data-i18n="footer.faq">{T("footer.faq")}</a>
-        <a href="contato.html" data-i18n="nav.contato">{T("nav.contato")}</a>
+        <a href="/" data-i18n="nav.home">{T("nav.home")}</a>
+        <a href="/projetos" data-i18n="nav.projetos">{T("nav.projetos")}</a>
+        <a href="/servicos" data-i18n="nav.servicos">{T("nav.servicos")}</a>
+        <a href="/monte-seu-projeto" data-i18n="nav.monte">{T("nav.monte")}</a>
+        <a href="/faq" data-i18n="footer.faq">{T("footer.faq")}</a>
+        <a href="/contato" data-i18n="nav.contato">{T("nav.contato")}</a>
       </div>
 
       <div class="footer-col">
         <h4 data-i18n="footer.h.services">{T("footer.h.services")}</h4>
-        <a href="servicos.html" data-i18n="footer.s1">{T("footer.s1")}</a>
-        <a href="servicos.html" data-i18n="footer.s2">{T("footer.s2")}</a>
-        <a href="servicos.html" data-i18n="footer.s3">{T("footer.s3")}</a>
-        <a href="servicos.html" data-i18n="footer.s4">{T("footer.s4")}</a>
-        <a href="servicos.html" data-i18n="footer.s5">{T("footer.s5")}</a>
-        <a href="servicos.html" data-i18n="footer.s6">{T("footer.s6")}</a>
+        <a href="/servicos" data-i18n="footer.s1">{T("footer.s1")}</a>
+        <a href="/servicos" data-i18n="footer.s2">{T("footer.s2")}</a>
+        <a href="/servicos" data-i18n="footer.s3">{T("footer.s3")}</a>
+        <a href="/servicos" data-i18n="footer.s4">{T("footer.s4")}</a>
+        <a href="/servicos" data-i18n="footer.s5">{T("footer.s5")}</a>
+        <a href="/servicos" data-i18n="footer.s6">{T("footer.s6")}</a>
       </div>
 
       <div class="footer-col">

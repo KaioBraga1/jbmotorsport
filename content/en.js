@@ -425,7 +425,7 @@ window.I18N.en = {
   "faq.02-bloco.06-quanto-tempo-demora": "How long does a custom harness take?",
   "faq.02-bloco.07-prazos-e-valores": "Lead times and prices",
   "faq.02-bloco.08-depende-do-nivel": "It depends on the project level: <b>Level 01</b> (tuned street car) 3 to 7 business days; <b>Level 02</b> (performance) 7 to 15 days; <b>Level 03</b> (competition) 15 to 30 days; and <b>Level 04</b> (one-off) is quoted on request.",
-  "faq.02-bloco.09-os-niveis-estao": "The levels are detailed in <a href=\"monte-seu-projeto.html\" class=\"link\">Build Your Project</a>.",
+  "faq.02-bloco.09-os-niveis-estao": "The levels are detailed in <a href=\"/monte-seu-projeto\" class=\"link\">Build Your Project</a>.",
   "faq.02-bloco.10-quanto-custa-um": "How much does a custom harness and calibration cost?",
   "faq.02-bloco.11-nao-trabalhamos-com": "We don't work with a fixed price list: the price depends on the number of circuits, the condition of the current electrical system and the car's goal. At first contact you receive the <b>investment range</b> for your project level; the final price comes after the vehicle evaluation.",
   "faq.02-bloco.12-com-quais-ecus": "Which ECUs do you work with?",
@@ -498,7 +498,7 @@ window.I18N.en = {
   "contato.02-whatsapp.16-recebemos-clientes-de": "We receive customers from other cities and states. In that case, we agree on the drop-off date and the vehicle's stay before the car leaves.",
   "contato.02-whatsapp.17-abrir-no-google": "Open in Google Maps →",
   "contato.02-whatsapp.18-mapa-localizacao-da": "MAP — WORKSHOP LOCATION",
-  "contato.02-whatsapp.19-quer-adiantar-o": "<strong>Want to speed things up?</strong> Go through <a href=\"monte-seu-projeto.html\" class=\"link\">Build Your Project</a> first: there you identify your harness and programmable ECU project level and start the conversation with the technical brief ready.",
+  "contato.02-whatsapp.19-quer-adiantar-o": "<strong>Want to speed things up?</strong> Go through <a href=\"/monte-seu-projeto\" class=\"link\">Build Your Project</a> first: there you identify your harness and programmable ECU project level and start the conversation with the technical brief ready.",
 
   // --- bloco: chama-no
   "contato.03-chama-no.01-chama-no-whatsapp": "Message us on WhatsApp",
