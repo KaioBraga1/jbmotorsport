@@ -15,10 +15,10 @@ window.SITE = {
   /* como o telefone aparece escrito na tela */
   telefoneExibicao: "(11) 93933-1390",
   email: "contato@jbmotorsport.com.br",
-  endereco: "Rua Exemplo, 000 — Bairro",
-  cidade: "São Paulo",
+  endereco: "Rua São João, 246B — Jordanopolis",
+  cidade: "Arujá",
   estado: "SP",
-  cep: "00000-000",
+  cep: "07411-185",
   instagram: "https://www.instagram.com/injecaodesprogramavel/"
   /* horários de atendimento e mensagem padrão do WhatsApp:
      chaves "site.hours" e "site.defaultMsg" em content/pt.js e en.js */

@@ -109,7 +109,7 @@ def nav(current):
     <div class="mm-contact">
       <a href="#" data-href="tel" data-site="telefone">(11) 93933-1390</a><br>
       <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a><br>
-      <span data-site="cidadeUf">São Paulo — SP</span>
+      <span data-site="cidadeUf">Arujá — SP</span>
     </div>
   </div>
 </div>'''
@@ -157,8 +157,8 @@ def footer():
         <h4 data-i18n="footer.h.contact">{T("footer.h.contact")}</h4>
         <a href="#" data-wa=""><span data-i18n="footer.waLabel">{T("footer.waLabel")}</span> <span data-site="telefone">(11) 93933-1390</span></a>
         <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a>
-        <a href="#" data-href="maps"><span data-site="endereco">Rua Exemplo, 000</span></a>
-        <a href="#" data-href="maps"><span data-site="cidadeUf">São Paulo — SP</span></a>
+        <a href="#" data-href="maps"><span data-site="endereco">Rua São João, 246B</span></a>
+        <a href="#" data-href="maps"><span data-site="cidadeUf">Arujá — SP</span></a>
         <a href="#" data-href="instagram">Instagram</a>
         <p style="margin-top:12px;font-size:12px;" data-i18n="footer.hours">{T("footer.hours")}</p>
       </div>
@@ -166,7 +166,7 @@ def footer():
     </div>
     <div class="footer-bottom">
       <span>&copy; <span id="yr">2026</span> <span data-i18n="footer.copyright">{T("footer.copyright")}</span></span>
-      <span><span data-i18n="footer.bottomRight">{T("footer.bottomRight")}</span> <span data-site="cidadeUf">São Paulo — SP</span></span>
+      <span><span data-i18n="footer.bottomRight">{T("footer.bottomRight")}</span> <span data-site="cidadeUf">Arujá — SP</span></span>
     </div>
   </div>
 </footer>
