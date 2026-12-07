@@ -69,14 +69,15 @@ WA_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-
            ' 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0'
            ' 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>')
 
-# Marca: quadrado azul com "JB" desenhado (não depende de fonte) e um ponto âmbar.
-LOGO = ('<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">'
-        '<rect class="bm-bg" width="32" height="32"/>'
-        '<g class="bm-fg" transform="translate(0 1.3)"><path d="M11 7h3.4v10.8c0 3-1.8 4.6-4.7 4.6-1.3 0-2.3-.2-3.1-.6v-2.9'
-        'c.7.4 1.5.6 2.3.6 1.5 0 2.1-.7 2.1-2.2z"/>'
-        '<path fill-rule="evenodd" d="M17 7h5.6c3 0 4.8 1.4 4.8 3.8 0 1.5-.8 2.6-2.1 3.1 1.7.4 2.7 1.7 2.7 3.5 0 2.7-2 4.6-5.3'
-        ' 4.6H17zM20.3 9.8v3.4h1.9c1.2 0 1.9-.6 1.9-1.7s-.7-1.7-1.9-1.7zM20.3 15.9v3.7h2.2c1.3 0 2.1-.7 2.1-1.9s-.8-1.8-2.1-1.8z"/></g>'
-        '<rect x="26" y="26" width="3" height="3" fill="#F5A623"/></svg>')
+# Marca original da JB Motorsport: duas barras inclinadas (azul e prata),
+# "JB Motorsport" em itálico e o slogan embaixo.
+LOGO = '<span class="brand-mark" aria-hidden="true"><span></span><span></span></span>'
+
+
+def brand_text(sub=True):
+    s = f'<span class="brand-sub" data-i18n="brand.slogan">{T("brand.slogan")}</span>' if sub else ""
+    return f'<span class="brand-text"><span class="brand-jb">JB Motorsport</span>{s}</span>'
+
 
 LANG_TOGGLE = ('<div class="lang-toggle" role="group" aria-label="{aria}" data-i18n-attr="aria-label:nav.langAria">'
                '<button type="button" data-lang="pt">PT</button><span aria-hidden="true">/</span>'
@@ -95,7 +96,7 @@ def nav(current):
         for f, k in ORDER)
     return f'''<a class="sr-only" href="#conteudo" data-i18n="nav.skip">{T("nav.skip")}</a>
 <header class="site-nav" id="siteNav">
-  <a href="/" class="brand" aria-label="{T("nav.homeAria")}" data-i18n-attr="aria-label:nav.homeAria">{LOGO}<span class="brand-jb">JB Motorsport</span></a>
+  <a href="/" class="brand" aria-label="{T("nav.homeAria")}" data-i18n-attr="aria-label:nav.homeAria">{LOGO}{brand_text()}</a>
   <nav class="nav-links" aria-label="{T("nav.mainAria")}" data-i18n-attr="aria-label:nav.mainAria">
     {links}
   </nav>
@@ -108,7 +109,7 @@ def nav(current):
 
 <div class="mobile-menu" id="mobileMenu">
   <div class="mm-head">
-    <a href="/" class="brand">{LOGO}<span class="brand-jb">JB Motorsport</span></a>
+    <a href="/" class="brand">{LOGO}{brand_text()}</a>
     <button class="close-btn" id="closeMenu" aria-label="{T("nav.closeMenu")}" data-i18n-attr="aria-label:nav.closeMenu">&times;</button>
   </div>
   {mlinks}
@@ -125,13 +126,15 @@ def nav(current):
 # ---------------------------------------------------------------- RODAPÉ
 def footer():
     return f'''<footer class="site-footer" data-chapter="dark">
-  <a href="/" class="f-name" aria-label="{T("nav.homeAria")}" data-i18n-attr="aria-label:nav.homeAria">JB Motor<span>sport</span></a>
   <div class="f-row">
+    <div class="f-brand">
+      <a href="/" class="brand brand-lg" aria-label="{T("nav.homeAria")}" data-i18n-attr="aria-label:nav.homeAria">{LOGO}{brand_text()}</a>
     <div class="f-places">
       <a href="#" data-wa=""><span data-site="telefone">(11) 93933-1390</span></a>
       <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a>
       <a href="#" data-href="instagram">@injecaodesprogramavel</a>
       <a href="#" data-href="maps" class="addr"><span data-site="endereco">Rua São João, 246B — Jordanopolis</span>, <span data-site="cidadeUf">Arujá — SP</span></a>
+    </div>
     </div>
     <div class="f-cols">
       <div class="f-col">

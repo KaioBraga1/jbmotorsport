@@ -25,7 +25,7 @@ window.I18N.pt = {
   // ======================================================================
   // COMUM A TODAS AS PÁGINAS (menu, rodapé, WhatsApp, horários)
   // ======================================================================
-  "brand.slogan": "ZF8HP STANDALONE · CAR SWAP ENGINEERING",
+  "brand.slogan": "CAR SWAP ENGINEERING",
   "nav.skip": "Pular para o conteúdo",
   "nav.homeAria": "JB Motorsport — página inicial",
   "nav.home": "Home",
@@ -618,6 +618,14 @@ window.I18N.pt = {
   "home.v2.rowsAria": "Serviços e marcas",
   "home.v2.closeTitle": "Manda o câmbio.",
   "home.v2.closeText": "A gente faz ele falar. Carro, motor, câmbio e objetivo já bastam para uma direção técnica. Quem responde é quem instala e calibra.",
+  "home.map.title": "Um mapa sem buracos, ponto a ponto",
+  "home.map.text": "Motor e câmbio calibrados no dinamômetro, célula por célula, para o seu carro. Passe o cursor no mapa e leia o avanço em cada rotação e carga.",
+  "home.map.rt": "Avanço de ignição",
+  "home.map.kAdv": "Avanço",
+  "home.map.kRpm": "Rotação",
+  "home.map.kLoad": "Carga",
+  "home.map.cue": "Passe o cursor ou toque no mapa",
+  "home.map.cta": "Monte seu Projeto",
   "zf.h1a": "Câmbio ZF8HP",
   "zf.h1b": "standalone",
   "zf.sub": "Instalação, chicote, integração CAN e calibração das trocas do ZF 8HP com TCU dedicado, para swap ou para tirar o câmbio do módulo de fábrica.",

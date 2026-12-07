@@ -12,7 +12,7 @@ window.I18N.en = {
   // ======================================================================
   // COMUM A TODAS AS PÁGINAS (menu, rodapé, WhatsApp, horários)
   // ======================================================================
-  "brand.slogan": "ZF8HP STANDALONE · CAR SWAP ENGINEERING",
+  "brand.slogan": "CAR SWAP ENGINEERING",
   "nav.skip": "Skip to content",
   "nav.homeAria": "JB Motorsport — home page",
   "nav.home": "Home",
@@ -607,6 +607,14 @@ window.I18N.en = {
   "home.v2.rowsAria": "Services and brands",
   "home.v2.closeTitle": "Bring the gearbox.",
   "home.v2.closeText": "We make it talk. Car, engine, gearbox and goal are enough for a technical direction. The person who answers is the one who installs and calibrates.",
+  "home.map.title": "A map with no holes, point by point",
+  "home.map.text": "Engine and gearbox calibrated on the dyno, cell by cell, for your car. Hover the map and read the timing at every rpm and load.",
+  "home.map.rt": "Ignition timing",
+  "home.map.kAdv": "Timing",
+  "home.map.kRpm": "RPM",
+  "home.map.kLoad": "Load",
+  "home.map.cue": "Hover or tap the map",
+  "home.map.cta": "Build your project",
   "zf.h1a": "ZF8HP gearbox",
   "zf.h1b": "standalone",
   "zf.sub": "Installation, harness, CAN integration and shift calibration for the ZF 8HP with a dedicated TCU, for a swap or to free the gearbox from the factory module.",
