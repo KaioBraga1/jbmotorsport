@@ -20,15 +20,23 @@ from html.parser import HTMLParser
 ROOT = pathlib.Path(__file__).resolve().parent
 
 # ---------------------------------------------------------------- páginas
-# arquivo -> (chave do texto do menu, ...). A ORDEM daqui é a ordem do menu.
+# arquivo -> chave do texto do menu. A ORDEM daqui é a ordem do menu do celular.
 ORDER = [
     ("index.html",             "nav.home"),
-    ("projetos.html",          "nav.projetos"),
+    ("zf8hp.html",             "nav.zf"),
     ("servicos.html",          "nav.servicos"),
+    ("projetos.html",          "nav.projetos"),
     ("monte-seu-projeto.html", "nav.monte"),
+    ("parceiros.html",         "nav.parceiros"),
     ("faq.html",               "nav.faq"),
     ("contato.html",           "nav.contato"),
 ]
+# links da barra do computador (os outros ficam no menu do celular e no rodapé)
+DESKTOP = ["zf8hp.html", "servicos.html", "projetos.html", "parceiros.html", "contato.html"]
+
+
+def url(fname):
+    return "/" if fname == "index.html" else "/" + fname[:-5]
 
 
 # ---------------------------------------------------------------- textos PT
@@ -61,6 +69,15 @@ WA_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-
            ' 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0'
            ' 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>')
 
+# Marca: quadrado azul com "JB" desenhado (não depende de fonte) e um ponto âmbar.
+LOGO = ('<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">'
+        '<rect class="bm-bg" width="32" height="32"/>'
+        '<g class="bm-fg" transform="translate(0 1.3)"><path d="M11 7h3.4v10.8c0 3-1.8 4.6-4.7 4.6-1.3 0-2.3-.2-3.1-.6v-2.9'
+        'c.7.4 1.5.6 2.3.6 1.5 0 2.1-.7 2.1-2.2z"/>'
+        '<path fill-rule="evenodd" d="M17 7h5.6c3 0 4.8 1.4 4.8 3.8 0 1.5-.8 2.6-2.1 3.1 1.7.4 2.7 1.7 2.7 3.5 0 2.7-2 4.6-5.3'
+        ' 4.6H17zM20.3 9.8v3.4h1.9c1.2 0 1.9-.6 1.9-1.7s-.7-1.7-1.9-1.7zM20.3 15.9v3.7h2.2c1.3 0 2.1-.7 2.1-1.9s-.8-1.8-2.1-1.8z"/></g>'
+        '<rect x="26" y="26" width="3" height="3" fill="#F5A623"/></svg>')
+
 LANG_TOGGLE = ('<div class="lang-toggle" role="group" aria-label="{aria}" data-i18n-attr="aria-label:nav.langAria">'
                '<button type="button" data-lang="pt">PT</button><span aria-hidden="true">/</span>'
                '<button type="button" data-lang="en">EN</button></div>')
@@ -68,47 +85,37 @@ LANG_TOGGLE = ('<div class="lang-toggle" role="group" aria-label="{aria}" data-i
 
 # ---------------------------------------------------------------- MENU
 def nav(current):
+    keys = dict(ORDER)
     links = "\n    ".join(
         '<a href="{h}"{cls} data-i18n="{k}">{t}</a>'.format(
-            h=h, k=k, t=T(k), cls=' class="active" aria-current="page"' if h == current else "")
-        for h, k in ORDER)
+            h=url(f), k=keys[f], t=T(keys[f]), cls=' class="active" aria-current="page"' if f == current else "")
+        for f in DESKTOP)
     mlinks = "\n  ".join(
-        '<a class="mm-link" href="{h}"><span class="mm-t" data-i18n="{k}">{t}</span><span>0{i}</span></a>'.format(
-            h=h, k=k, t=T(k), i=i + 1)
-        for i, (h, k) in enumerate(ORDER))
+        '<a class="mm-link" href="{h}" data-i18n="{k}">{t}</a>'.format(h=url(f), k=k, t=T(k))
+        for f, k in ORDER)
     return f'''<a class="sr-only" href="#conteudo" data-i18n="nav.skip">{T("nav.skip")}</a>
-<nav class="site-nav">
-  <a href="/" class="brand" aria-label="{T("nav.homeAria")}" data-i18n-attr="aria-label:nav.homeAria">
-    <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
-    <div class="brand-text">
-      <span class="brand-jb">JB Motorsport</span>
-      <span class="brand-sub" data-i18n="brand.slogan">{T("brand.slogan")}</span>
-    </div>
-  </a>
-  <div class="nav-links">
+<header class="site-nav" id="siteNav">
+  <a href="/" class="brand" aria-label="{T("nav.homeAria")}" data-i18n-attr="aria-label:nav.homeAria">{LOGO}<span class="brand-jb">JB Motorsport</span></a>
+  <nav class="nav-links" aria-label="{T("nav.mainAria")}" data-i18n-attr="aria-label:nav.mainAria">
     {links}
-  </div>
+  </nav>
   <div class="nav-right">
     {LANG_TOGGLE.format(aria=T("nav.langAria"))}
     <a href="#" class="whats-btn" data-wa="">{WA_ICON}<span data-i18n="nav.whatsapp">{T("nav.whatsapp")}</span></a>
-    <button class="nav-burger" id="burgerBtn" aria-label="{T("nav.openMenu")}" data-i18n-attr="aria-label:nav.openMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <button class="nav-burger" id="burgerBtn" aria-label="{T("nav.openMenu")}" data-i18n-attr="aria-label:nav.openMenu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
   </div>
-</nav>
+</header>
 
 <div class="mobile-menu" id="mobileMenu">
   <div class="mm-head">
-    <div class="brand">
-      <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
-      <div class="brand-text"><span class="brand-jb">JB Motorsport</span></div>
-    </div>
+    <a href="/" class="brand">{LOGO}<span class="brand-jb">JB Motorsport</span></a>
     <button class="close-btn" id="closeMenu" aria-label="{T("nav.closeMenu")}" data-i18n-attr="aria-label:nav.closeMenu">&times;</button>
   </div>
   {mlinks}
   <div class="mm-foot">
-    <a href="#" class="btn btn-wa" data-wa="">{WA_ICON}<span data-i18n="nav.whatsapp">{T("nav.whatsapp")}</span></a>
+    <a href="#" class="btn btn-night" data-wa="">{WA_ICON}<span data-i18n="nav.whatsapp">{T("nav.whatsapp")}</span></a>
     <div class="mm-contact">
       <a href="#" data-href="tel" data-site="telefone">(11) 93933-1390</a><br>
-      <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a><br>
       <span data-site="cidadeUf">Arujá — SP</span>
     </div>
   </div>
@@ -117,57 +124,43 @@ def nav(current):
 
 # ---------------------------------------------------------------- RODAPÉ
 def footer():
-    return f'''<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-
-      <div class="footer-col">
-        <a href="/" class="brand" style="margin-bottom:14px;">
-          <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
-          <div class="brand-text">
-            <span class="brand-jb">JB Motorsport</span>
-            <span class="brand-sub" data-i18n="brand.slogan">{T("brand.slogan")}</span>
-          </div>
-        </a>
-        <p data-i18n="footer.about">{T("footer.about")}</p>
-        <p class="tagline" style="margin-top:14px;" data-i18n="footer.brandsLine">{T("footer.brandsLine")}</p>
+    return f'''<footer class="site-footer" data-chapter="dark">
+  <a href="/" class="f-name" aria-label="{T("nav.homeAria")}" data-i18n-attr="aria-label:nav.homeAria">JB Motor<span>sport</span></a>
+  <div class="f-row">
+    <div class="f-places">
+      <a href="#" data-wa=""><span data-site="telefone">(11) 93933-1390</span></a>
+      <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a>
+      <a href="#" data-href="instagram">@injecaodesprogramavel</a>
+      <a href="#" data-href="maps" class="addr"><span data-site="endereco">Rua São João, 246B — Jordanopolis</span>, <span data-site="cidadeUf">Arujá — SP</span></a>
+    </div>
+    <div class="f-cols">
+      <div class="f-col">
+        <h2 data-i18n="footer.h.zf">{T("footer.h.zf")}</h2>
+        <a href="/zf8hp" data-i18n="footer.zf1">{T("footer.zf1")}</a>
+        <a href="/zf8hp#calculadora" data-i18n="footer.zf2">{T("footer.zf2")}</a>
+        <a href="/zf8hp#perguntas" data-i18n="footer.zf3">{T("footer.zf3")}</a>
       </div>
-
-      <div class="footer-col">
-        <h4 data-i18n="footer.h.nav">{T("footer.h.nav")}</h4>
-        <a href="/" data-i18n="nav.home">{T("nav.home")}</a>
-        <a href="/projetos" data-i18n="nav.projetos">{T("nav.projetos")}</a>
-        <a href="/servicos" data-i18n="nav.servicos">{T("nav.servicos")}</a>
-        <a href="/monte-seu-projeto" data-i18n="nav.monte">{T("nav.monte")}</a>
-        <a href="/faq" data-i18n="footer.faq">{T("footer.faq")}</a>
-        <a href="/contato" data-i18n="nav.contato">{T("nav.contato")}</a>
-      </div>
-
-      <div class="footer-col">
-        <h4 data-i18n="footer.h.services">{T("footer.h.services")}</h4>
+      <div class="f-col">
+        <h2 data-i18n="footer.h.services">{T("footer.h.services")}</h2>
         <a href="/servicos" data-i18n="footer.s1">{T("footer.s1")}</a>
         <a href="/servicos" data-i18n="footer.s2">{T("footer.s2")}</a>
         <a href="/servicos" data-i18n="footer.s3">{T("footer.s3")}</a>
         <a href="/servicos" data-i18n="footer.s4">{T("footer.s4")}</a>
-        <a href="/servicos" data-i18n="footer.s5">{T("footer.s5")}</a>
-        <a href="/servicos" data-i18n="footer.s6">{T("footer.s6")}</a>
       </div>
-
-      <div class="footer-col">
-        <h4 data-i18n="footer.h.contact">{T("footer.h.contact")}</h4>
-        <a href="#" data-wa=""><span data-i18n="footer.waLabel">{T("footer.waLabel")}</span> <span data-site="telefone">(11) 93933-1390</span></a>
-        <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a>
-        <a href="#" data-href="maps"><span data-site="endereco">Rua São João, 246B</span></a>
-        <a href="#" data-href="maps"><span data-site="cidadeUf">Arujá — SP</span></a>
-        <a href="#" data-href="instagram">Instagram</a>
-        <p style="margin-top:12px;font-size:12px;" data-i18n="footer.hours">{T("footer.hours")}</p>
+      <div class="f-col">
+        <h2 data-i18n="footer.h.company">{T("footer.h.company")}</h2>
+        <a href="/projetos" data-i18n="nav.projetos">{T("nav.projetos")}</a>
+        <a href="/monte-seu-projeto" data-i18n="nav.monte">{T("nav.monte")}</a>
+        <a href="/parceiros" data-i18n="nav.parceiros">{T("nav.parceiros")}</a>
+        <a href="/faq" data-i18n="footer.faq">{T("footer.faq")}</a>
+        <a href="/contato" data-i18n="nav.contato">{T("nav.contato")}</a>
       </div>
-
     </div>
-    <div class="footer-bottom">
-      <span>&copy; <span id="yr">2026</span> <span data-i18n="footer.copyright">{T("footer.copyright")}</span></span>
-      <span><span data-i18n="footer.bottomRight">{T("footer.bottomRight")}</span> <span data-site="cidadeUf">Arujá — SP</span></span>
-    </div>
+  </div>
+  <div class="f-legal">
+    <span>&copy; <span id="yr">2026</span> JB Motorsport · <span data-i18n="footer.hours">{T("footer.hours")}</span></span>
+    <span data-i18n="footer.credit">{T("footer.credit")}</span>
+    <a href="#conteudo" data-i18n="footer.top">{T("footer.top")}</a>
   </div>
 </footer>
 

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-page="zf">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1E6FFF">
+<script>document.documentElement.classList.add('js');</script>
+
+<title>Câmbio ZF8HP Standalone: TCU, Integração CAN e Swap | JB Motorsport</title>
+<meta name="description" content="ZF8HP standalone com TCU Turbolamik, MaxxECU, CANTCU ou FuelTech: instalação, chicote, integração CAN com a injeção e calibração de trocas para swap. Calculadora de marchas e perguntas frequentes.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://jbmotorsport.com.br/zf8hp">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="JB Motorsport">
+<meta property="og:title" content="Câmbio ZF8HP Standalone: TCU, Integração CAN e Swap | JB Motorsport">
+<meta property="og:description" content="Instalação, integração CAN e calibração do ZF8HP com TCU standalone. Calcule suas marchas.">
+<meta property="og:url" content="https://jbmotorsport.com.br/zf8hp">
+<meta property="og:image" content="https://jbmotorsport.com.br/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css?v=4">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://jbmotorsport.com.br/zf8hp#servico",
+      "name": "Instalação, integração CAN e calibração de câmbio ZF8HP standalone",
+      "serviceType": "Instalação e calibração de câmbio automático ZF8HP com TCU standalone",
+      "description": "Swap e integração do câmbio ZF 8HP com TCU standalone (Turbolamik, MaxxECU, CANTCU ou FuelTech), chicote sob medida, integração CAN com a ECU do motor e calibração de trocas em dinamômetro.",
+      "url": "https://jbmotorsport.com.br/zf8hp",
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "provider": { "@type": "AutoRepair", "@id": "https://jbmotorsport.com.br/#oficina", "name": "JB Motorsport", "telephone": "+5511939331390",
+        "address": { "@type": "PostalAddress", "streetAddress": "Rua São João, 246B — Jordanopolis", "addressLocality": "Arujá", "addressRegion": "SP", "postalCode": "07411-185", "addressCountry": "BR" } }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jbmotorsport.com.br/" },
+        { "@type": "ListItem", "position": 2, "name": "Câmbio ZF8HP standalone", "item": "https://jbmotorsport.com.br/zf8hp" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "O que é um ZF8HP standalone?", "acceptedAnswer": { "@type": "Answer", "text": "É o câmbio automático de oito marchas ZF 8HP comandado por um TCU dedicado, e não pelo módulo original do carro de onde ele veio. O TCU recebe da injeção, pela rede CAN, a rotação, o torque e a posição do acelerador, e decide as trocas conforme a calibração feita para o seu carro." } },
+        { "@type": "Question", "name": "Quais TCUs vocês usam no ZF8HP?", "acceptedAnswer": { "@type": "Answer", "text": "Turbolamik, MaxxECU, CANTCU e FuelTech. A escolha depende da injeção que o carro usa, das funções que você quer (paddle shift, launch, modos de condução) e do orçamento. Definimos isso junto no escopo, antes de comprar qualquer peça." } },
+        { "@type": "Question", "name": "O ZF8HP standalone funciona com qualquer injeção programável?", "acceptedAnswer": { "@type": "Answer", "text": "Funciona com as injeções que transmitem rotação, carga e acelerador pela rede CAN, o que inclui as principais plataformas do mercado. Para injeções sem CAN ou com protocolo fechado, avaliamos o caso antes de fechar o projeto." } },
+        { "@type": "Question", "name": "Dá para usar o seletor original e paddle shift?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Usamos o seletor original do carro doador ou um aftermarket, e borboletas no volante quando o projeto pede. Os modos automático, sport e manual são configurados na calibração." } },
+        { "@type": "Question", "name": "Preciso de um chicote novo para o câmbio?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. O chicote do câmbio, do TCU e da rede CAN é construído sob medida para o carro, com conectores vedados, cada via identificada e diagrama as-built entregue junto." } },
+        { "@type": "Question", "name": "Quanto tempo leva um projeto ZF8HP?", "acceptedAnswer": { "@type": "Answer", "text": "Depende do ponto em que o carro chega: com motor e câmbio já montados, ou com o swap mecânico ainda por fazer. O prazo é definido por escrito no escopo, depois de avaliarmos o carro e o controle escolhido." } },
+        { "@type": "Question", "name": "Vocês atendem clientes de outras cidades?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. A oficina fica em Arujá, na Grande São Paulo, e recebemos carros de outras cidades e estados. Agendamos a entrada com antecedência para o serviço sair em sequência." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!--#NAV#-->
+<a class="sr-only" href="#conteudo" data-i18n="nav.skip">Pular para o conteúdo</a>
+<header class="site-nav" id="siteNav">
+  <a href="/" class="brand" aria-label="JB Motorsport — página inicial" data-i18n-attr="aria-label:nav.homeAria"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="bm-bg" width="32" height="32"/><g class="bm-fg" transform="translate(0 1.3)"><path d="M11 7h3.4v10.8c0 3-1.8 4.6-4.7 4.6-1.3 0-2.3-.2-3.1-.6v-2.9c.7.4 1.5.6 2.3.6 1.5 0 2.1-.7 2.1-2.2z"/><path fill-rule="evenodd" d="M17 7h5.6c3 0 4.8 1.4 4.8 3.8 0 1.5-.8 2.6-2.1 3.1 1.7.4 2.7 1.7 2.7 3.5 0 2.7-2 4.6-5.3 4.6H17zM20.3 9.8v3.4h1.9c1.2 0 1.9-.6 1.9-1.7s-.7-1.7-1.9-1.7zM20.3 15.9v3.7h2.2c1.3 0 2.1-.7 2.1-1.9s-.8-1.8-2.1-1.8z"/></g><rect x="26" y="26" width="3" height="3" fill="#F5A623"/></svg><span class="brand-jb">JB Motorsport</span></a>
+  <nav class="nav-links" aria-label="Principal" data-i18n-attr="aria-label:nav.mainAria">
+    <a href="/zf8hp" class="active" aria-current="page" data-i18n="nav.zf">ZF8HP</a>
+    <a href="/servicos" data-i18n="nav.servicos">Serviços</a>
+    <a href="/projetos" data-i18n="nav.projetos">Projetos</a>
+    <a href="/parceiros" data-i18n="nav.parceiros">Parceiros</a>
+    <a href="/contato" data-i18n="nav.contato">Contato</a>
+  </nav>
+  <div class="nav-right">
+    <div class="lang-toggle" role="group" aria-label="Idioma" data-i18n-attr="aria-label:nav.langAria"><button type="button" data-lang="pt">PT</button><span aria-hidden="true">/</span><button type="button" data-lang="en">EN</button></div>
+    <a href="#" class="whats-btn" data-wa=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span data-i18n="nav.whatsapp">Falar no WhatsApp</span></a>
+    <button class="nav-burger" id="burgerBtn" aria-label="Abrir menu" data-i18n-attr="aria-label:nav.openMenu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mm-head">
+    <a href="/" class="brand"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="bm-bg" width="32" height="32"/><g class="bm-fg" transform="translate(0 1.3)"><path d="M11 7h3.4v10.8c0 3-1.8 4.6-4.7 4.6-1.3 0-2.3-.2-3.1-.6v-2.9c.7.4 1.5.6 2.3.6 1.5 0 2.1-.7 2.1-2.2z"/><path fill-rule="evenodd" d="M17 7h5.6c3 0 4.8 1.4 4.8 3.8 0 1.5-.8 2.6-2.1 3.1 1.7.4 2.7 1.7 2.7 3.5 0 2.7-2 4.6-5.3 4.6H17zM20.3 9.8v3.4h1.9c1.2 0 1.9-.6 1.9-1.7s-.7-1.7-1.9-1.7zM20.3 15.9v3.7h2.2c1.3 0 2.1-.7 2.1-1.9s-.8-1.8-2.1-1.8z"/></g><rect x="26" y="26" width="3" height="3" fill="#F5A623"/></svg><span class="brand-jb">JB Motorsport</span></a>
+    <button class="close-btn" id="closeMenu" aria-label="Fechar menu" data-i18n-attr="aria-label:nav.closeMenu">&times;</button>
+  </div>
+  <a class="mm-link" href="/" data-i18n="nav.home">Home</a>
+  <a class="mm-link" href="/zf8hp" data-i18n="nav.zf">ZF8HP</a>
+  <a class="mm-link" href="/servicos" data-i18n="nav.servicos">Serviços</a>
+  <a class="mm-link" href="/projetos" data-i18n="nav.projetos">Projetos</a>
+  <a class="mm-link" href="/monte-seu-projeto" data-i18n="nav.monte">Monte seu Projeto</a>
+  <a class="mm-link" href="/parceiros" data-i18n="nav.parceiros">Parceiros</a>
+  <a class="mm-link" href="/faq" data-i18n="nav.faq">FAQ</a>
+  <a class="mm-link" href="/contato" data-i18n="nav.contato">Contato</a>
+  <div class="mm-foot">
+    <a href="#" class="btn btn-night" data-wa=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span data-i18n="nav.whatsapp">Falar no WhatsApp</span></a>
+    <div class="mm-contact">
+      <a href="#" data-href="tel" data-site="telefone">(11) 93933-1390</a><br>
+      <span data-site="cidadeUf">Arujá — SP</span>
+    </div>
+  </div>
+</div>
+<!--#/NAV#-->
+
+<main id="conteudo">
+
+<section class="hero hero-long" data-chapter="blue">
+  <h1><span class="l1" data-i18n="zf.h1a">Câmbio ZF8HP</span><span class="l2" data-i18n="zf.h1b">standalone</span></h1>
+  <div class="hero-foot">
+    <p data-i18n="zf.sub">Instalação, chicote, integração CAN e calibração das trocas do ZF 8HP com TCU dedicado, para swap ou para tirar o câmbio do módulo de fábrica.</p>
+    <div class="hero-actions">
+      <a href="#calculadora" class="btn btn-ghost btn-lg" data-i18n="home.v2.calcLink">Calcular minhas marchas</a>
+      <a href="#" class="btn btn-night btn-lg" data-wa="Olá! Quero falar sobre um projeto com câmbio ZF8HP. Meu carro/motor é: " data-i18n-wa="home.zf8.ctaMsg">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>
+        <span data-i18n="home.v2.cta">Falar sobre o meu ZF8HP</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== O QUE É / POR QUE STANDALONE ===================== -->
+<section class="chapter frame" data-chapter="dark" aria-labelledby="artTitle">
+  <div class="article">
+    <div class="side rise">
+      <h2 id="artTitle" data-i18n="zf.artTitle">O câmbio dos swaps sérios</h2>
+      <p class="muted" style="margin-top:20px;max-width:34ch" data-i18n="zf.artSide">Oito marchas, trocas rápidas, conversor com lock-up e capacidade de torque para motores muito preparados.</p>
+      <figure class="side-fig" style="margin:40px 0 0">
+        <img src="img/projetos/supra.jpg" width="960" height="1280" alt="Toyota GR Supra com o capô aberto na bancada da JB Motorsport" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover">
+        <figcaption class="muted" style="margin-top:10px;font-size:var(--step-small)" data-i18n="menu.cap">Toyota GR Supra na bancada. O Supra já sai de fábrica com um ZF8HP.</figcaption>
+      </figure>
+    </div>
+    <div class="body rise" style="--i:1">
+      <h3 data-i18n="zf.a1t">O que é o ZF8HP</h3>
+      <p data-i18n="zf.a1p1">O 8HP é a família de câmbios automáticos de oito marchas da ZF, montada de fábrica em carros de várias marcas, como BMW, Toyota, Jaguar, Land Rover, Dodge e Audi. Por dentro, quatro conjuntos de engrenagens planetárias e cinco elementos de embreagem combinam as oito relações, e só dois desses elementos ficam abertos em cada marcha. É isso que deixa as trocas rápidas e o câmbio compacto para o que ele aguenta.</p>
+      <p data-i18n="zf.a1p2">Por isso ele virou o câmbio preferido de quem faz swap: aguenta motores muito preparados, tem marchas curtas para sair forte e longas para rodar baixo na estrada, e existe em grande quantidade no mercado de usados.</p>
+
+      <h3 data-i18n="zf.a2t">Por que standalone</h3>
+      <p data-i18n="zf.a2p1">De fábrica, o ZF8HP depende do módulo do carro doador, que conversa com o motor, o painel, o imobilizador e outros módulos numa rede fechada. Num swap, quase nada disso está presente. Adaptar o módulo original costuma terminar em gambiarra, falha intermitente e calibração que ninguém consegue mudar.</p>
+      <p data-i18n="zf.a2p2">Com um <strong>TCU standalone</strong>, o câmbio passa a ser comandado por um controlador dedicado, aberto à calibração. Ele recebe da injeção, pela <strong>rede CAN</strong>, a rotação, o torque e a posição do acelerador, e decide as trocas do jeito que foi calibrado para o seu carro.</p>
+
+      <h3 data-i18n="zf.a3t">Controles com que trabalhamos</h3>
+      <ul>
+        <li data-i18n="zf.a3l1"><strong>Turbolamik</strong>, controle dedicado ao ZF8HP.</li>
+        <li data-i18n="zf.a3l2"><strong>MaxxECU</strong>, quando motor e câmbio ficam na mesma plataforma.</li>
+        <li data-i18n="zf.a3l3"><strong>CANTCU</strong>, TCU standalone que se integra a diversas injeções pela CAN.</li>
+        <li data-i18n="zf.a3l4"><strong>FuelTech</strong>, integrado ao ecossistema FuelTech do carro.</li>
+      </ul>
+
+      <h3 data-i18n="zf.a4t">O que calibramos</h3>
+      <p data-i18n="zf.a4p1">Pontos de troca por carga e rotação, tempo de troca, pressão das embreagens, travamento do conversor (lock-up), redução de torque durante a troca, launch e modos de condução. Tudo validado com log no dinamômetro e na rua, e entregue documentado.</p>
+
+      <div class="table-scroll">
+        <table class="ratios">
+          <caption data-i18n="zf.tCap">Relações de referência do ZF8HP por geração. Confirme pela etiqueta do seu câmbio: há variações por aplicação.</caption>
+          <thead><tr><th scope="col" data-i18n="zf.tGen">Geração</th><th scope="col">1ª</th><th scope="col">2ª</th><th scope="col">3ª</th><th scope="col">4ª</th><th scope="col">5ª</th><th scope="col">6ª</th><th scope="col">7ª</th><th scope="col">8ª</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-i18n="zf.tG1">1ª (8HP45, 8HP70)</th><td>4,714</td><td>3,143</td><td>2,106</td><td>1,667</td><td>1,285</td><td>1,000</td><td>0,839</td><td>0,667</td></tr>
+            <tr><th scope="row" data-i18n="zf.tG2">2ª (8HP50, 8HP75)</th><td>5,000</td><td>3,200</td><td>2,143</td><td>1,720</td><td>1,314</td><td>1,000</td><td>0,822</td><td>0,640</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<figure class="band" data-chapter="dark" data-drift>
+  <img src="assets/planetary-gears-maybach-motors-vl2-zeppelin-museum.jpg" width="1600" height="1200" alt="Engrenagens planetárias em corte, expostas no Zeppelin Museum" loading="lazy" decoding="async">
+  <figcaption data-i18n="home.v2.bandCap">Engrenagens planetárias em corte (motor Maybach, Zeppelin Museum). O ZF8HP combina quatro conjuntos planetários para fazer suas oito marchas.</figcaption>
+</figure>
+
+<!-- ===================== CALCULADORA ===================== -->
+<section class="chapter frame" data-chapter="paper" id="calculadora" aria-labelledby="calcTitle">
+  <div class="calc-head">
+    <h2 id="calcTitle" class="rise" data-i18n="calc.title">Calcule suas marchas</h2>
+    <p class="rise" style="--i:1" data-i18n="calc.lead">Escolha a geração do câmbio, a rotação de troca, o pneu e o diferencial. A tabela mostra a velocidade em cada uma das oito marchas e para quanto a rotação cai na troca.</p>
+  </div>
+  <div class="calc" data-calc>
+    <form class="calc-form rise" style="--i:2" onsubmit="return false">
+      <div class="field">
+        <label for="cGen" data-i18n="calc.gen">Geração do ZF8HP</label>
+        <select id="cGen" name="gen">
+          <option value="1" data-i18n="calc.gen1">1ª geração (8HP45, 8HP70)</option>
+          <option value="2" data-i18n="calc.gen2">2ª geração (8HP50, 8HP75)</option>
+        </select>
+      </div>
+      <div class="field">
+        <div class="rpm-out"><label for="cRpm" data-i18n="calc.rpm">Rotação de troca</label><output id="cRpmOut" for="cRpm">7.000 rpm</output></div>
+        <input id="cRpm" name="rpm" type="range" min="4000" max="9500" step="100" value="7000">
+      </div>
+      <div class="field">
+        <span class="lab" data-i18n="calc.tyre">Pneu</span>
+        <div class="row3">
+          <label><input id="cW" type="number" inputmode="numeric" min="155" max="355" step="5" value="275" aria-label="Largura"><span data-i18n="calc.width">largura</span></label>
+          <label><input id="cA" type="number" inputmode="numeric" min="25" max="80" step="5" value="35" aria-label="Perfil"><span data-i18n="calc.aspect">perfil</span></label>
+          <label><input id="cR" type="number" inputmode="numeric" min="13" max="22" step="1" value="19" aria-label="Aro"><span data-i18n="calc.rim">aro</span></label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="cD" data-i18n="calc.diff">Relação do diferencial</label>
+        <input id="cD" type="number" inputmode="decimal" min="2" max="5.5" step="0.01" value="3.15">
+      </div>
+    </form>
+    <div class="calc-out rise" style="--i:3">
+      <table>
+        <thead><tr>
+          <th scope="col" data-i18n="calc.thGear">Marcha</th>
+          <th scope="col" class="hide-s" data-i18n="calc.thRatio">Relação</th>
+          <th scope="col" data-i18n="calc.thSpeed">Velocidade</th>
+          <th scope="col" data-i18n="calc.thDrop">Rotação após a troca</th>
+        </tr></thead>
+        <tbody id="cBody">
+<tr><td class="g">1ª</td><td class="hide-s">4,714</td><td>60 km/h<span class="bar" style="width:14.1%"></span></td><td>4.667 rpm</td></tr>
+<tr><td class="g">2ª</td><td class="hide-s">3,143</td><td>90 km/h<span class="bar" style="width:21.2%"></span></td><td>4.690 rpm</td></tr>
+<tr><td class="g">3ª</td><td class="hide-s">2,106</td><td>134 km/h<span class="bar" style="width:31.7%"></span></td><td>5.541 rpm</td></tr>
+<tr><td class="g">4ª</td><td class="hide-s">1,667</td><td>170 km/h<span class="bar" style="width:40.0%"></span></td><td>5.396 rpm</td></tr>
+<tr><td class="g">5ª</td><td class="hide-s">1,285</td><td>220 km/h<span class="bar" style="width:51.9%"></span></td><td>5.447 rpm</td></tr>
+<tr><td class="g">6ª</td><td class="hide-s">1,000</td><td>283 km/h<span class="bar" style="width:66.7%"></span></td><td>5.873 rpm</td></tr>
+<tr><td class="g">7ª</td><td class="hide-s">0,839</td><td>337 km/h<span class="bar" style="width:79.5%"></span></td><td>5.565 rpm</td></tr>
+<tr class="top"><td class="g">8ª</td><td class="hide-s">0,667</td><td>424 km/h<span class="bar" style="width:100.0%"></span></td><td>—</td></tr>
+</tbody>
+      </table>
+      <div class="calc-sum">
+        <p id="cSum" aria-live="polite"></p>
+        <a href="#" class="btn btn-primary" id="cWa" data-i18n="calc.send">Mandar este cálculo no WhatsApp</a>
+      </div>
+      <p class="calc-note" data-i18n="calc.note">Valores teóricos, sem patinagem do conversor nem arrasto. As relações são de referência: confirme pela etiqueta do seu câmbio, porque há variações por aplicação.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== O QUE ENTRA ===================== -->
+<section class="chapter frame" data-chapter="dark2" aria-labelledby="menuTitle">
+  <div class="menu-wrap">
+    <div class="menu-sheet rise">
+      <h2 id="menuTitle" data-i18n="menu.title">O que entra num projeto ZF8HP</h2>
+      <table>
+        <caption data-i18n="menu.g1">Controle</caption>
+        <tr><td class="n"><span data-i18n="menu.i1">TCU standalone</span><small data-i18n="menu.i1d">Turbolamik, MaxxECU, CANTCU ou FuelTech, escolhido pelo projeto</small></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
+        <tr><td class="n"><span data-i18n="menu.i2">Chicote do câmbio e da rede CAN</span><small data-i18n="menu.i2d">Feito sob medida, com conectores vedados e cada via identificada</small></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
+        <tr><td class="n"><span data-i18n="menu.i3">Integração com a ECU do motor</span><small data-i18n="menu.i3d">Rotação, torque, TPS e marcha compartilhados pela CAN</small></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
+      </table>
+      <table>
+        <caption data-i18n="menu.g2">Calibração</caption>
+        <tr><td class="n"><span data-i18n="menu.i4">Pontos e tempo de troca</span></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
+        <tr><td class="n"><span data-i18n="menu.i5">Pressão das embreagens e lock-up</span></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
+        <tr><td class="n"><span data-i18n="menu.i6">Launch e modos de condução</span></td><td class="v" data-i18n="menu.proj">sob projeto</td></tr>
+      </table>
+      <table>
+        <caption data-i18n="menu.g3">Comandos e painel</caption>
+        <tr><td class="n"><span data-i18n="menu.i7">Seletor original ou aftermarket</span></td><td class="v" data-i18n="menu.proj">sob projeto</td></tr>
+        <tr><td class="n"><span data-i18n="menu.i8">Paddle shift no volante</span></td><td class="v" data-i18n="menu.opt">opcional</td></tr>
+        <tr><td class="n"><span data-i18n="menu.i9">Dash e painel pela CAN</span></td><td class="v" data-i18n="menu.opt">opcional</td></tr>
+      </table>
+      <table>
+        <caption data-i18n="menu.g4">Entrega</caption>
+        <tr><td class="n"><span data-i18n="menu.i10">Diagrama as-built e log das trocas</span></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
+      </table>
+    </div>
+    <div class="menu-side">
+      <p class="rise" data-i18n="zf.side">O Jaguar abaixo é da mesma família de carros que já saem de fábrica com o ZF8HP. Num swap, é esse câmbio que vai para o seu projeto, com o controle que você escolher.</p>
+      <figure class="rise" style="--i:1">
+        <img src="img/projetos/jaguar.jpg" width="1200" height="1600" alt="Jaguar branco no elevador da JB Motorsport durante a instalação" loading="lazy" decoding="async">
+        <figcaption data-i18n="zf.sideCap">Jaguar no elevador da JB Motorsport.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PERGUNTAS ===================== -->
+<section class="chapter frame" data-chapter="dark" id="perguntas" aria-labelledby="faqTitle">
+  <div class="qa">
+    <h2 id="faqTitle" class="qa-h rise" data-i18n="zf.faqTitle">Perguntas sobre ZF8HP</h2>
+    <figure class="a rise" style="--i:1">
+      <img src="img/projetos/dart.jpg" width="960" height="1280" alt="Dodge Dart com o capô aberto na oficina" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/3;object-fit:cover">
+      <figcaption class="muted" style="margin-top:10px;font-size:var(--step-small)" data-i18n="parc.cap">Dodge Dart na bancada da JB Motorsport.</figcaption>
+    </figure>
+
+    <h3 class="q rise" data-i18n="zf.q1">O que é um ZF8HP standalone?</h3>
+    <div class="a rise" style="--i:1"><p data-i18n="zf.r1">É o câmbio automático de oito marchas ZF 8HP comandado por um TCU dedicado, e não pelo módulo original do carro de onde ele veio. O TCU recebe da injeção, pela rede CAN, a rotação, o torque e a posição do acelerador, e decide as trocas conforme a calibração feita para o seu carro.</p></div>
+
+    <h3 class="q rise" data-i18n="zf.q2">Quais TCUs vocês usam?</h3>
+    <div class="a rise" style="--i:1"><p data-i18n="zf.r2">Turbolamik, MaxxECU, CANTCU e FuelTech. A escolha depende da injeção que o carro usa, das funções que você quer (paddle shift, launch, modos de condução) e do orçamento. Definimos isso junto no escopo, antes de comprar qualquer peça.</p></div>
+
+    <h3 class="q rise" data-i18n="zf.q3">Funciona com qualquer injeção?</h3>
+    <div class="a rise" style="--i:1"><p data-i18n="zf.r3">Funciona com as injeções que transmitem rotação, carga e acelerador pela rede CAN, o que inclui as principais plataformas do mercado. Para injeções sem CAN ou com protocolo fechado, avaliamos o caso antes de fechar o projeto.</p></div>
+
+    <h3 class="q rise" data-i18n="zf.q4">Dá para usar seletor original e paddle shift?</h3>
+    <div class="a rise" style="--i:1"><p data-i18n="zf.r4">Sim. Usamos o seletor original do carro doador ou um aftermarket, e borboletas no volante quando o projeto pede. Os modos automático, sport e manual são configurados na calibração.</p></div>
+
+    <h3 class="q rise" data-i18n="zf.q5">Preciso de um chicote novo?</h3>
+    <div class="a rise" style="--i:1"><p data-i18n="zf.r5">Sim. O chicote do câmbio, do TCU e da rede CAN é construído sob medida para o carro, com conectores vedados, cada via identificada e diagrama as-built entregue junto.</p></div>
+
+    <h3 class="q rise" data-i18n="zf.q6">Quanto tempo leva?</h3>
+    <div class="a rise" style="--i:1"><p data-i18n="zf.r6">Depende do ponto em que o carro chega: com motor e câmbio já montados, ou com o swap mecânico ainda por fazer. O prazo é definido por escrito no escopo, depois de avaliarmos o carro e o controle escolhido.</p></div>
+
+    <h3 class="q rise" data-i18n="zf.q7">Vocês atendem outras cidades?</h3>
+    <div class="a rise" style="--i:1"><p data-i18n="zf.r7">Sim. A oficina fica em Arujá, na Grande São Paulo, e recebemos carros de outras cidades e estados. Agendamos a entrada com antecedência para o serviço sair em sequência.</p></div>
+  </div>
+</section>
+
+<!-- ===================== FECHAMENTO ===================== -->
+<section class="close" data-chapter="blue" aria-labelledby="closeTitle">
+  <h2 id="closeTitle"  data-i18n="home.v2.closeTitle">Manda o câmbio.</h2>
+  <div class="close-foot">
+    <p  style="--i:1" data-i18n="home.v2.closeText">A gente faz ele falar. Carro, motor, câmbio e objetivo já bastam para uma direção técnica. Quem responde é quem instala e calibra.</p>
+    <a href="#" class="btn btn-night btn-lg" style="--i:2" data-wa="Olá! Quero falar sobre um projeto com câmbio ZF8HP. Meu carro/motor é: " data-i18n-wa="home.zf8.ctaMsg">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>
+      <span data-i18n="nav.whatsapp">Falar no WhatsApp</span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!--#FOOTER#-->
+<footer class="site-footer" data-chapter="dark">
+  <a href="/" class="f-name" aria-label="JB Motorsport — página inicial" data-i18n-attr="aria-label:nav.homeAria">JB Motor<span>sport</span></a>
+  <div class="f-row">
+    <div class="f-places">
+      <a href="#" data-wa=""><span data-site="telefone">(11) 93933-1390</span></a>
+      <a href="#" data-href="email" data-site="email">contato@jbmotorsport.com.br</a>
+      <a href="#" data-href="instagram">@injecaodesprogramavel</a>
+      <a href="#" data-href="maps" class="addr"><span data-site="endereco">Rua São João, 246B — Jordanopolis</span>, <span data-site="cidadeUf">Arujá — SP</span></a>
+    </div>
+    <div class="f-cols">
+      <div class="f-col">
+        <h2 data-i18n="footer.h.zf">ZF8HP</h2>
+        <a href="/zf8hp" data-i18n="footer.zf1">Câmbio ZF8HP standalone</a>
+        <a href="/zf8hp#calculadora" data-i18n="footer.zf2">Calculadora de marchas</a>
+        <a href="/zf8hp#perguntas" data-i18n="footer.zf3">Perguntas sobre ZF8HP</a>
+      </div>
+      <div class="f-col">
+        <h2 data-i18n="footer.h.services">Serviços</h2>
+        <a href="/servicos" data-i18n="footer.s1">Chicote sob medida</a>
+        <a href="/servicos" data-i18n="footer.s2">Calibração de injeção</a>
+        <a href="/servicos" data-i18n="footer.s3">Instalação de injeção programável</a>
+        <a href="/servicos" data-i18n="footer.s4">Diagnóstico elétrico</a>
+      </div>
+      <div class="f-col">
+        <h2 data-i18n="footer.h.company">JB Motorsport</h2>
+        <a href="/projetos" data-i18n="nav.projetos">Projetos</a>
+        <a href="/monte-seu-projeto" data-i18n="nav.monte">Monte seu Projeto</a>
+        <a href="/parceiros" data-i18n="nav.parceiros">Parceiros</a>
+        <a href="/faq" data-i18n="footer.faq">Perguntas frequentes</a>
+        <a href="/contato" data-i18n="nav.contato">Contato</a>
+      </div>
+    </div>
+  </div>
+  <div class="f-legal">
+    <span>&copy; <span id="yr">2026</span> JB Motorsport · <span data-i18n="footer.hours">Seg a sex 08h–18h · Sáb 08h–12h<br>Atendimento com agendamento.</span></span>
+    <span data-i18n="footer.credit">Foto das engrenagens planetárias: Daderot, CC0, via Wikimedia Commons.</span>
+    <a href="#conteudo" data-i18n="footer.top">Voltar ao topo</a>
+  </div>
+</footer>
+
+<a href="#" class="wa-float" data-wa="" aria-label="Falar no WhatsApp" data-i18n-attr="aria-label:nav.whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg></a>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<!--#/FOOTER#-->
+
+<script src="content/pt.js?v=4"></script>
+<script src="content/en.js?v=4"></script>
+<script src="content/brands.js?v=4"></script>
+<script src="js/i18n.js?v=4"></script>
+<script src="js/site.js?v=4"></script>
+<script src="js/nav.js?v=4"></script>
+<script src="js/zf-calc.js?v=4"></script>
+</body>
+</html>

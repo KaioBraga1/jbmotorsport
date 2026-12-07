@@ -346,7 +346,7 @@
 
     /* eixos RPM / carga */
     ctx.fillStyle = 'rgba(139,149,160,0.85)';
-    ctx.font = (W < 640 ? "9px " : "10px ") + "'JetBrains Mono',monospace";
+    ctx.font = (W < 640 ? "9px " : "10px ") + "'Hanken Grotesk',sans-serif";
     ctx.textAlign = 'center';
     var stepI = W < 640 ? 4 : 3;
     for (i = 0; i < COLS; i += stepI) {
