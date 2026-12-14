@@ -10,6 +10,8 @@
 <meta name="description" content="Dúvidas frequentes sobre chicote automotivo sob medida, calibração de injeção programável, prazos, valores, ECUs atendidas e atendimento a clientes de outras cidades.">
 <meta name="keywords" content="dúvidas chicote automotivo, quanto custa chicote sob medida, prazo chicote, calibração de injeção dúvidas, qual ECU escolher, FuelTech Link Haltech ACES EFI, dinamômetro, injeção programável perguntas">
 <meta name="robots" content="index, follow">
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="Arujá, São Paulo">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="canonical" href="https://jbmotorsport.com.br/faq">
@@ -25,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Hanken+Grotesk:wght@400;500&display=swap">
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/style.css?v=14">
 
 <script type="application/ld+json">
 {
@@ -56,6 +58,7 @@
   <a href="/" class="brand" aria-label="JB Motorsport — página inicial" data-i18n-attr="aria-label:nav.homeAria"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span class="brand-text"><span class="brand-jb">JB Motorsport</span><span class="brand-sub" data-i18n="brand.slogan">CAR SWAP ENGINEERING</span></span></a>
   <nav class="nav-links" aria-label="Principal" data-i18n-attr="aria-label:nav.mainAria">
     <a href="/zf8hp" data-i18n="nav.zf">ZF8HP</a>
+    <a href="/integracao-can" data-i18n="nav.can">Integração CAN</a>
     <a href="/servicos" data-i18n="nav.servicos">Serviços</a>
     <a href="/projetos" data-i18n="nav.projetos">Projetos</a>
     <a href="/parceiros" data-i18n="nav.parceiros">Parceiros</a>
@@ -75,6 +78,7 @@
   </div>
   <a class="mm-link" href="/" data-i18n="nav.home">Home</a>
   <a class="mm-link" href="/zf8hp" data-i18n="nav.zf">ZF8HP</a>
+  <a class="mm-link" href="/integracao-can" data-i18n="nav.can">Integração CAN</a>
   <a class="mm-link" href="/servicos" data-i18n="nav.servicos">Serviços</a>
   <a class="mm-link" href="/projetos" data-i18n="nav.projetos">Projetos</a>
   <a class="mm-link" href="/monte-seu-projeto" data-i18n="nav.monte">Monte seu Projeto</a>
@@ -290,9 +294,17 @@
       </div>
     </div>
   </div>
+  <nav class="f-links" aria-label="Informações legais" data-i18n-attr="aria-label:footer.l.aria">
+    <a href="/faq" data-i18n="footer.l.faq">FAQ</a>
+    <a href="/privacidade" data-i18n="footer.l.priv">Políticas de Privacidade</a>
+    <a href="/termos-de-uso" data-i18n="footer.l.terms">Termos e Condições de Uso do Site</a>
+    <a href="/garantia" data-i18n="footer.l.warranty">Termos de Garantia</a>
+    <a href="/termos-de-utilizacao" data-i18n="footer.l.use">Termos de Utilização dos Produtos e Serviços</a>
+    <a href="/recomendacoes-de-uso" data-i18n="footer.l.recs">Recomendações de Uso</a>
+  </nav>
   <div class="f-legal">
-    <span>&copy; <span id="yr">2026</span> JB Motorsport · <span data-i18n="footer.hours">Seg a sex 08h–18h · Sáb 08h–12h<br>Atendimento com agendamento.</span></span>
-    <span data-i18n="footer.credit">Foto das engrenagens planetárias: Daderot, CC0, via Wikimedia Commons.</span>
+    <span>&copy; <span id="yr">2026</span> JB Motorsport. <span data-i18n="footer.rights">Todos os direitos reservados.</span> <span class="f-sep" aria-hidden="true">|</span> <span data-i18n="footer.dev">Desenvolvido por Osten</span></span>
+    <span data-i18n="footer.hours">Seg a sex 08h–18h · Sáb 08h–12h<br>Atendimento com agendamento.</span>
     <a href="#conteudo" data-i18n="footer.top">Voltar ao topo</a>
   </div>
 </footer>
@@ -302,12 +314,13 @@
 <!--#/FOOTER#-->
 
 <!-- Textos e marcas editáveis: content/pt.js, content/en.js, content/brands.js -->
-<script src="content/pt.js?v=5"></script>
-<script src="content/en.js?v=5"></script>
-<script src="content/brands.js?v=5"></script>
-<script src="js/i18n.js?v=5"></script>
-<script src="js/site.js?v=5"></script>
-<script src="js/nav.js?v=5"></script>
+<script src="content/pt.js?v=14"></script>
+<script src="content/en.js?v=14"></script>
+<script src="content/brands.js?v=14"></script>
+<script src="js/i18n.js?v=14"></script>
+<script src="js/site.js?v=14"></script>
+<script src="js/nav.js?v=14"></script>
+<script src="js/paths-bg.js?v=14"></script>
 <script>
 (function () {
   var items = Array.prototype.slice.call(document.querySelectorAll('.acc-item'));

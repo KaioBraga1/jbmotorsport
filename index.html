@@ -6,9 +6,11 @@
 <meta name="theme-color" content="#1E6FFF">
 <script>document.documentElement.classList.add('js');</script>
 
-<title>Câmbio ZF8HP Standalone, Swap e Calibração | JB Motorsport</title>
-<meta name="description" content="Especialista em câmbio ZF8HP com TCU standalone: instalação, integração CAN e calibração de trocas para swaps. Chicote sob medida e injeção programável em Arujá, Grande São Paulo.">
+<title>JB Motorsport | Engenharia de swap, ZF8HP, CAN e injeção programável</title>
+<meta name="description" content="Engenharia de swap em Arujá, SP: câmbio ZF8HP standalone, integração CAN, chicote sob medida, injeção programável e calibração em dinamômetro.">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="Arujá, São Paulo">
 <link rel="canonical" href="https://jbmotorsport.com.br/">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -16,8 +18,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="JB Motorsport">
-<meta property="og:title" content="Câmbio ZF8HP Standalone, Swap e Calibração | JB Motorsport">
-<meta property="og:description" content="ZF8HP com TCU standalone e rede CAN, chicote sob medida e calibração em dinamômetro.">
+<meta property="og:title" content="JB Motorsport | Engenharia de swap, ZF8HP, CAN e injeção programável">
+<meta property="og:description" content="Engenharia de swap: câmbio, rede CAN, chicote sob medida, injeção programável e calibração em dinamômetro.">
 <meta property="og:url" content="https://jbmotorsport.com.br/">
 <meta property="og:image" content="https://jbmotorsport.com.br/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -27,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Hanken+Grotesk:wght@400;500&display=swap">
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/style.css?v=14">
 
 <script type="application/ld+json">
 {
@@ -90,6 +92,7 @@
   <a href="/" class="brand" aria-label="JB Motorsport — página inicial" data-i18n-attr="aria-label:nav.homeAria"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span class="brand-text"><span class="brand-jb">JB Motorsport</span><span class="brand-sub" data-i18n="brand.slogan">CAR SWAP ENGINEERING</span></span></a>
   <nav class="nav-links" aria-label="Principal" data-i18n-attr="aria-label:nav.mainAria">
     <a href="/zf8hp" data-i18n="nav.zf">ZF8HP</a>
+    <a href="/integracao-can" data-i18n="nav.can">Integração CAN</a>
     <a href="/servicos" data-i18n="nav.servicos">Serviços</a>
     <a href="/projetos" data-i18n="nav.projetos">Projetos</a>
     <a href="/parceiros" data-i18n="nav.parceiros">Parceiros</a>
@@ -109,6 +112,7 @@
   </div>
   <a class="mm-link" href="/" data-i18n="nav.home">Home</a>
   <a class="mm-link" href="/zf8hp" data-i18n="nav.zf">ZF8HP</a>
+  <a class="mm-link" href="/integracao-can" data-i18n="nav.can">Integração CAN</a>
   <a class="mm-link" href="/servicos" data-i18n="nav.servicos">Serviços</a>
   <a class="mm-link" href="/projetos" data-i18n="nav.projetos">Projetos</a>
   <a class="mm-link" href="/monte-seu-projeto" data-i18n="nav.monte">Monte seu Projeto</a>
@@ -127,36 +131,32 @@
 
 <main id="conteudo">
 
-<!-- ===================== HERO: ZF8HP standalone ===================== -->
+<!-- ===================== HERO ===================== -->
 <section class="hero" data-chapter="blue">
-  <h1><span class="l1" data-i18n="home.v2.h1a">ZF8HP</span><span class="l2" data-i18n="home.v2.h1b">standalone</span></h1>
+  <h1><span class="l1" data-i18n="home.v2.h1a">Engenharia</span><span class="l2" data-i18n="home.v2.h1b">de swap</span></h1>
   <div class="hero-foot">
-    <p data-i18n="home.v2.sub">A JB Motorsport instala, integra e calibra o câmbio ZF8HP com TCU standalone e rede CAN, no motor e no carro que você escolher.</p>
+    <p data-i18n="home.v2.sub">Câmbio, rede CAN, chicote e injeção programável, feitos sob medida para o seu carro. Escolha o assunto e veja os detalhes.</p>
     <div class="hero-actions">
-      <a href="#calculadora" class="btn btn-ghost btn-lg" data-i18n="home.v2.calcLink">Calcular minhas marchas</a>
-      <a href="#" class="btn btn-night btn-lg" data-wa="Olá! Quero falar sobre um projeto com câmbio ZF8HP. Meu carro/motor é: " data-i18n-wa="home.zf8.ctaMsg">
+      <a href="#assuntos" class="btn btn-ghost btn-lg" data-i18n="home.v3.see">Ver o que fazemos</a>
+      <a href="#" class="btn btn-night btn-lg" data-wa="">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>
-        <span data-i18n="home.v2.cta">Falar sobre o meu ZF8HP</span>
+        <span data-i18n="home.v3.cta">Falar no WhatsApp</span>
       </a>
     </div>
   </div>
 </section>
 
-<!-- ===================== ANTES E DEPOIS: OEM x TCU ===================== -->
-<section class="chapter frame" data-chapter="dark" aria-labelledby="vsTitle">
-  <div class="versus-top">
-    <h2 id="vsTitle" class="rise" data-i18n="home.v2.vsTitle">Sem o módulo de fábrica</h2>
-    <p class="rise" style="--i:1" data-i18n="home.v2.vsText">Num swap, o ZF8HP chega sem o carro que sabia controlá-lo: o módulo original pede imobilizador, rede de fábrica e o painel do doador. Trocamos tudo isso por um TCU standalone que conversa com a sua injeção pela rede CAN, e a calibração das trocas passa a ser sua.</p>
-  </div>
-  <div class="versus">
-    <div class="vs-old rise" style="--i:2">
-      <div class="vs-box" aria-hidden="true"><div class="vs-word">OEM</div></div>
-      <p class="vs-cap muted" data-i18n="home.v2.vsOld">O módulo do carro doador fica para trás.</p>
-    </div>
-    <div class="vs-new rise" style="--i:3">
-      <div class="vs-box" aria-hidden="true"><div class="vs-word">TCU</div></div>
-      <p class="vs-cap" data-i18n="home.v2.vsNew">No lugar, o TCU standalone que a gente instala.</p>
-    </div>
+<!-- ===================== ASSUNTOS (prévia, cada um leva à sua página) ===================== -->
+<section class="chapter frame" data-chapter="dark" id="assuntos" aria-label="Assuntos" data-i18n-attr="aria-label:home.hub.aria">
+  <div class="hub">
+    <a class="hub-card rise" href="/zf8hp">
+      <div><h2 data-i18n="home.hub.zfTitle">Câmbio ZF8HP</h2><p data-i18n="home.hub.zfText">Instalação, TCU standalone e calibração das trocas, com calculadora de marchas.</p></div>
+      <span class="go" data-i18n="home.hub.go">Ver detalhes</span>
+    </a>
+    <a class="hub-card rise" style="--i:1" href="/integracao-can">
+      <div><h2 data-i18n="home.hub.canTitle">Integração CAN</h2><p data-i18n="home.hub.canText">Motor, câmbio e painel conversando na mesma rede, com rotação, torque e marcha compartilhados.</p></div>
+      <span class="go" data-i18n="home.hub.go">Ver detalhes</span>
+    </a>
   </div>
 </section>
 
@@ -187,121 +187,6 @@
   </div>
 </section>
 
-<!-- ===================== CALCULADORA DE MARCHAS ===================== -->
-<section class="chapter frame" data-chapter="paper" id="calculadora" aria-labelledby="calcTitle">
-  <div class="calc-head">
-    <h2 id="calcTitle" class="rise" data-i18n="calc.title">Calcule suas marchas</h2>
-    <p class="rise" style="--i:1" data-i18n="calc.lead">Escolha a geração do câmbio, a rotação de troca, o pneu e o diferencial. A tabela mostra a velocidade em cada uma das oito marchas e para quanto a rotação cai na troca.</p>
-  </div>
-  <div class="calc" data-calc>
-    <form class="calc-form rise" style="--i:2" onsubmit="return false">
-      <div class="field">
-        <label for="cGen" data-i18n="calc.gen">Geração do ZF8HP</label>
-        <select id="cGen" name="gen">
-          <option value="1" data-i18n="calc.gen1">1ª geração (8HP45, 8HP70)</option>
-          <option value="2" data-i18n="calc.gen2">2ª geração (8HP50, 8HP75)</option>
-        </select>
-      </div>
-      <div class="field">
-        <div class="rpm-out"><label for="cRpm" data-i18n="calc.rpm">Rotação de troca</label><output id="cRpmOut" for="cRpm">7.000 rpm</output></div>
-        <input id="cRpm" name="rpm" type="range" min="4000" max="9500" step="100" value="7000">
-      </div>
-      <div class="field">
-        <span class="lab" data-i18n="calc.tyre">Pneu</span>
-        <div class="row3">
-          <label><input id="cW" type="number" inputmode="numeric" min="155" max="355" step="5" value="275" aria-label="Largura"><span data-i18n="calc.width">largura</span></label>
-          <label><input id="cA" type="number" inputmode="numeric" min="25" max="80" step="5" value="35" aria-label="Perfil"><span data-i18n="calc.aspect">perfil</span></label>
-          <label><input id="cR" type="number" inputmode="numeric" min="13" max="22" step="1" value="19" aria-label="Aro"><span data-i18n="calc.rim">aro</span></label>
-        </div>
-      </div>
-      <div class="field">
-        <label for="cD" data-i18n="calc.diff">Relação do diferencial</label>
-        <input id="cD" type="number" inputmode="decimal" min="2" max="5.5" step="0.01" value="3.15">
-      </div>
-    </form>
-    <div class="calc-out rise" style="--i:3">
-      <table>
-        <thead><tr>
-          <th scope="col" data-i18n="calc.thGear">Marcha</th>
-          <th scope="col" class="hide-s" data-i18n="calc.thRatio">Relação</th>
-          <th scope="col" data-i18n="calc.thSpeed">Velocidade</th>
-          <th scope="col" data-i18n="calc.thDrop">Rotação após a troca</th>
-        </tr></thead>
-        <tbody id="cBody">
-<tr><td class="g">1ª</td><td class="hide-s">4,714</td><td>60 km/h<span class="bar" style="width:14.1%"></span></td><td>4.667 rpm</td></tr>
-<tr><td class="g">2ª</td><td class="hide-s">3,143</td><td>90 km/h<span class="bar" style="width:21.2%"></span></td><td>4.690 rpm</td></tr>
-<tr><td class="g">3ª</td><td class="hide-s">2,106</td><td>134 km/h<span class="bar" style="width:31.7%"></span></td><td>5.541 rpm</td></tr>
-<tr><td class="g">4ª</td><td class="hide-s">1,667</td><td>170 km/h<span class="bar" style="width:40.0%"></span></td><td>5.396 rpm</td></tr>
-<tr><td class="g">5ª</td><td class="hide-s">1,285</td><td>220 km/h<span class="bar" style="width:51.9%"></span></td><td>5.447 rpm</td></tr>
-<tr><td class="g">6ª</td><td class="hide-s">1,000</td><td>283 km/h<span class="bar" style="width:66.7%"></span></td><td>5.873 rpm</td></tr>
-<tr><td class="g">7ª</td><td class="hide-s">0,839</td><td>337 km/h<span class="bar" style="width:79.5%"></span></td><td>5.565 rpm</td></tr>
-<tr class="top"><td class="g">8ª</td><td class="hide-s">0,667</td><td>424 km/h<span class="bar" style="width:100.0%"></span></td><td>—</td></tr>
-</tbody>
-      </table>
-      <div class="calc-sum">
-        <p id="cSum" aria-live="polite"></p>
-        <a href="#" class="btn btn-primary" id="cWa" data-i18n="calc.send">Mandar este cálculo no WhatsApp</a>
-      </div>
-      <p class="calc-note" data-i18n="calc.note">Valores teóricos, sem patinagem do conversor nem arrasto. As relações são de referência: confirme pela etiqueta do seu câmbio, porque há variações por aplicação.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== O QUE ENTRA NUM PROJETO ===================== -->
-<section class="chapter frame" data-chapter="dark2" aria-labelledby="menuTitle">
-  <div class="menu-wrap">
-    <div class="menu-sheet rise">
-      <h2 id="menuTitle" data-i18n="menu.title">O que entra num projeto ZF8HP</h2>
-      <table>
-        <caption data-i18n="menu.g1">Controle</caption>
-        <tr><td class="n"><span data-i18n="menu.i1">TCU standalone</span><small data-i18n="menu.i1d">Turbolamik, MaxxECU, CANTCU ou FuelTech, escolhido pelo projeto</small></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
-        <tr><td class="n"><span data-i18n="menu.i2">Chicote do câmbio e da rede CAN</span><small data-i18n="menu.i2d">Feito sob medida, com conectores vedados e cada via identificada</small></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
-        <tr><td class="n"><span data-i18n="menu.i3">Integração com a ECU do motor</span><small data-i18n="menu.i3d">Rotação, torque, TPS e marcha compartilhados pela CAN</small></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
-      </table>
-      <table>
-        <caption data-i18n="menu.g2">Calibração</caption>
-        <tr><td class="n"><span data-i18n="menu.i4">Pontos e tempo de troca</span></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
-        <tr><td class="n"><span data-i18n="menu.i5">Pressão das embreagens e lock-up</span></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
-        <tr><td class="n"><span data-i18n="menu.i6">Launch e modos de condução</span></td><td class="v" data-i18n="menu.proj">sob projeto</td></tr>
-      </table>
-      <table>
-        <caption data-i18n="menu.g3">Comandos e painel</caption>
-        <tr><td class="n"><span data-i18n="menu.i7">Seletor original ou aftermarket</span></td><td class="v" data-i18n="menu.proj">sob projeto</td></tr>
-        <tr><td class="n"><span data-i18n="menu.i8">Paddle shift no volante</span></td><td class="v" data-i18n="menu.opt">opcional</td></tr>
-        <tr><td class="n"><span data-i18n="menu.i9">Dash e painel pela CAN</span></td><td class="v" data-i18n="menu.opt">opcional</td></tr>
-      </table>
-      <table>
-        <caption data-i18n="menu.g4">Entrega</caption>
-        <tr><td class="n"><span data-i18n="menu.i10">Diagrama as-built e log das trocas</span></td><td class="v inc" data-i18n="menu.inc">incluso</td></tr>
-      </table>
-    </div>
-    <div class="menu-side">
-      <p class="rise" data-i18n="menu.side">Cada linha deste cardápio sai documentada. Se um dia outro profissional mexer no carro, ele encontra o projeto pronto, não um enigma.</p>
-      <figure class="rise" style="--i:1">
-        <img src="img/projetos/supra.jpg" width="960" height="1280" alt="Toyota GR Supra com o capô aberto na bancada da JB Motorsport" loading="lazy" decoding="async">
-        <figcaption data-i18n="menu.cap">Toyota GR Supra na bancada. O Supra já sai de fábrica com um ZF8HP.</figcaption>
-      </figure>
-      <div class="btn-row"><a href="/zf8hp" class="btn btn-paper" data-i18n="menu.more">Tudo sobre ZF8HP standalone</a></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== FOTO INTEIRA ===================== -->
-<figure class="band" data-chapter="dark" data-drift>
-  <img src="assets/planetary-gears-maybach-motors-vl2-zeppelin-museum.jpg" width="1600" height="1200" alt="Engrenagens planetárias em corte, expostas no Zeppelin Museum" loading="lazy" decoding="async">
-  <figcaption data-i18n="home.v2.bandCap">Engrenagens planetárias em corte (motor Maybach, Zeppelin Museum). O ZF8HP combina quatro conjuntos planetários para fazer suas oito marchas.</figcaption>
-</figure>
-
-<!-- ===================== PROCESSO ===================== -->
-<section class="chapter frame" data-chapter="dark" aria-labelledby="stTitle">
-  <div class="stairs">
-    <div class="st rise"><h2 id="stTitle" data-i18n="home.v2.st1">Primeiro, você manda o carro.</h2><p data-i18n="home.v2.st1d">Carro, motor, câmbio e o uso que você quer: rua, arrancada ou pista. Pelo WhatsApp, com fotos.</p></div>
-    <div class="st rise" style="--i:1"><h3 data-i18n="home.v2.st2">Depois, desenhamos o sistema.</h3><p data-i18n="home.v2.st2d">Escolhemos o TCU, definimos a rede CAN e fechamos escopo, prazo e valor por escrito.</p></div>
-    <div class="st rise" style="--i:2"><h3 data-i18n="home.v2.st3">Então, construímos e instalamos.</h3><p data-i18n="home.v2.st3d">Chicote fio a fio e teste de continuidade via a via antes da primeira partida.</p></div>
-    <div class="st rise" style="--i:3"><h3 data-i18n="home.v2.st4">Por fim, calibramos no dinamômetro.</h3><p data-i18n="home.v2.st4d">Pontos de troca, pressões e lock-up acertados, com log de validação na entrega.</p></div>
-  </div>
-</section>
-
 <!-- ===================== PROJETOS ===================== -->
 <section class="chapter frame" data-chapter="dark2" aria-labelledby="wkTitle">
   <div class="tiles">
@@ -317,34 +202,71 @@
   </div>
 </section>
 
-<!-- ===================== SERVIÇOS DE BASE + INSTALADOR OFICIAL ===================== -->
-<section class="chapter frame" data-chapter="paper" aria-label="Serviços e marcas" data-i18n-attr="aria-label:home.v2.rowsAria">
-  <div class="rows-wrap">
-    <div class="rows rise">
-      <h2 data-i18n="home.v2.rows1">A base de todo projeto</h2>
-      <ul>
-        <li><a class="nm" href="/servicos" data-i18n="footer.s1">Chicote sob medida</a><span class="vl" data-i18n="home.v2.r1">níveis 01 a 04</span></li>
-        <li><a class="nm" href="/servicos" data-i18n="footer.s2">Calibração de injeção</a><span class="vl" data-i18n="home.v2.r2">em dinamômetro</span></li>
-        <li><a class="nm" href="/servicos" data-i18n="footer.s3">Instalação de injeção programável</a><span class="vl" data-i18n="home.v2.r3">plug-in ou standalone</span></li>
-        <li><a class="nm" href="/servicos" data-i18n="footer.s4">Diagnóstico elétrico</a><span class="vl" data-i18n="home.v2.r4">com osciloscópio</span></li>
-        <li><a class="nm" href="/servicos" data-i18n="footer.s6">Consultoria técnica</a><span class="vl" data-i18n="home.v2.r5">antes de comprar peça</span></li>
-        <li><a class="nm" href="/monte-seu-projeto" data-i18n="nav.monte">Monte seu Projeto</a><span class="vl" data-i18n="home.v2.r6">quatro níveis</span></li>
-      </ul>
+<!-- ===================== SERVIÇOS (prévia) ===================== -->
+<section class="chapter frame svc-sec" data-chapter="paper" aria-labelledby="svcTitle">
+  <div class="sec-head rise">
+    <h2 id="svcTitle" data-i18n="home.v2.rows1">A base de todo projeto</h2>
+    <a href="/servicos" class="tlink" data-i18n="home.rows.all">Ver todos os serviços</a>
+  </div>
+  <div class="svc-grid">
+      <a class="svc rise" style="--i:0" href="/servicos">
+        <span class="svc-n" aria-hidden="true"></span>
+        <span class="svc-t" data-i18n="footer.s1">Chicote sob medida</span>
+        <span class="svc-d" data-i18n="home.v2.r1">níveis 01 a 04</span>
+        <span class="svc-a" aria-hidden="true">&#8599;</span>
+      </a>
+      <a class="svc rise" style="--i:1" href="/servicos">
+        <span class="svc-n" aria-hidden="true"></span>
+        <span class="svc-t" data-i18n="footer.s2">Calibração de injeção</span>
+        <span class="svc-d" data-i18n="home.v2.r2">em dinamômetro</span>
+        <span class="svc-a" aria-hidden="true">&#8599;</span>
+      </a>
+      <a class="svc rise" style="--i:2" href="/servicos">
+        <span class="svc-n" aria-hidden="true"></span>
+        <span class="svc-t" data-i18n="footer.s3">Instalação de injeção programável</span>
+        <span class="svc-d" data-i18n="home.v2.r3">plug-in ou standalone</span>
+        <span class="svc-a" aria-hidden="true">&#8599;</span>
+      </a>
+      <a class="svc rise" style="--i:0" href="/servicos">
+        <span class="svc-n" aria-hidden="true"></span>
+        <span class="svc-t" data-i18n="footer.s4">Diagnóstico elétrico</span>
+        <span class="svc-d" data-i18n="home.v2.r4">com osciloscópio</span>
+        <span class="svc-a" aria-hidden="true">&#8599;</span>
+      </a>
+      <a class="svc rise" style="--i:1" href="/servicos">
+        <span class="svc-n" aria-hidden="true"></span>
+        <span class="svc-t" data-i18n="footer.s6">Consultoria técnica</span>
+        <span class="svc-d" data-i18n="home.v2.r5">antes de comprar peça</span>
+        <span class="svc-a" aria-hidden="true">&#8599;</span>
+      </a>
+      <a class="svc rise" style="--i:2" href="/monte-seu-projeto">
+        <span class="svc-n" aria-hidden="true"></span>
+        <span class="svc-t" data-i18n="nav.monte">Monte seu Projeto</span>
+        <span class="svc-d" data-i18n="home.v2.r6">quatro níveis</span>
+        <span class="svc-a" aria-hidden="true">&#8599;</span>
+      </a>
+  </div>
+</section>
+
+<!-- ===================== PARCEIROS (prévia) ===================== -->
+<section class="chapter frame parc-sec" data-chapter="dark2" aria-labelledby="parcTitle">
+  <div class="parc-prev">
+    <div class="rise">
+      <h2 id="parcTitle" data-i18n="home.installers.kicker">Instalador oficial</h2>
+      <p data-i18n="home.parc.text">Marcas de injeção e controle com as quais trabalhamos e somos instaladores.</p>
+      <a href="/parceiros" class="btn btn-ghost" data-i18n="home.parc.all">Ver todos os parceiros</a>
     </div>
-    <div class="rows rise" style="--i:1">
-      <h2 data-i18n="home.installers.kicker">Instalador oficial</h2>
-      <!-- linhas geradas por js/installers.js a partir de content/brands.js -->
-      <ul id="installerRows"></ul>
-    </div>
+    <!-- chips gerados por js/installers.js a partir de content/brands.js -->
+    <ul id="installerRows" class="chips rise" style="--i:1"></ul>
   </div>
 </section>
 
 <!-- ===================== FECHAMENTO ===================== -->
 <section class="close" data-chapter="blue" aria-labelledby="closeTitle">
-  <h2 id="closeTitle"  data-i18n="home.v2.closeTitle">Manda o câmbio.</h2>
+  <h2 id="closeTitle"  data-i18n="home.v3.closeTitle">Manda o projeto.</h2>
   <div class="close-foot">
-    <p  style="--i:1" data-i18n="home.v2.closeText">A gente faz ele falar. Carro, motor, câmbio e objetivo já bastam para uma direção técnica. Quem responde é quem instala e calibra.</p>
-    <a href="#" class="btn btn-night btn-lg" style="--i:2" data-wa="Olá! Quero falar sobre um projeto com câmbio ZF8HP. Meu carro/motor é: " data-i18n-wa="home.zf8.ctaMsg">
+    <p  style="--i:1" data-i18n="home.v3.closeText">Carro, motor e objetivo já bastam para uma direção técnica. Quem responde é quem instala e calibra.</p>
+    <a href="#" class="btn btn-night btn-lg" style="--i:2" data-wa="">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>
       <span data-i18n="nav.whatsapp">Falar no WhatsApp</span>
     </a>
@@ -389,9 +311,17 @@
       </div>
     </div>
   </div>
+  <nav class="f-links" aria-label="Informações legais" data-i18n-attr="aria-label:footer.l.aria">
+    <a href="/faq" data-i18n="footer.l.faq">FAQ</a>
+    <a href="/privacidade" data-i18n="footer.l.priv">Políticas de Privacidade</a>
+    <a href="/termos-de-uso" data-i18n="footer.l.terms">Termos e Condições de Uso do Site</a>
+    <a href="/garantia" data-i18n="footer.l.warranty">Termos de Garantia</a>
+    <a href="/termos-de-utilizacao" data-i18n="footer.l.use">Termos de Utilização dos Produtos e Serviços</a>
+    <a href="/recomendacoes-de-uso" data-i18n="footer.l.recs">Recomendações de Uso</a>
+  </nav>
   <div class="f-legal">
-    <span>&copy; <span id="yr">2026</span> JB Motorsport · <span data-i18n="footer.hours">Seg a sex 08h–18h · Sáb 08h–12h<br>Atendimento com agendamento.</span></span>
-    <span data-i18n="footer.credit">Foto das engrenagens planetárias: Daderot, CC0, via Wikimedia Commons.</span>
+    <span>&copy; <span id="yr">2026</span> JB Motorsport. <span data-i18n="footer.rights">Todos os direitos reservados.</span> <span class="f-sep" aria-hidden="true">|</span> <span data-i18n="footer.dev">Desenvolvido por Osten</span></span>
+    <span data-i18n="footer.hours">Seg a sex 08h–18h · Sáb 08h–12h<br>Atendimento com agendamento.</span>
     <a href="#conteudo" data-i18n="footer.top">Voltar ao topo</a>
   </div>
 </footer>
@@ -401,14 +331,14 @@
 <!--#/FOOTER#-->
 
 <!-- Textos e marcas editáveis: content/pt.js, content/en.js, content/brands.js -->
-<script src="content/pt.js?v=5"></script>
-<script src="content/en.js?v=5"></script>
-<script src="content/brands.js?v=5"></script>
-<script src="js/i18n.js?v=5"></script>
-<script src="js/site.js?v=5"></script>
-<script src="js/nav.js?v=5"></script>
-<script src="js/installers.js?v=5"></script>
-<script src="js/zf-calc.js?v=5"></script>
-<script src="js/map.js?v=5"></script>
+<script src="content/pt.js?v=14"></script>
+<script src="content/en.js?v=14"></script>
+<script src="content/brands.js?v=14"></script>
+<script src="js/i18n.js?v=14"></script>
+<script src="js/site.js?v=14"></script>
+<script src="js/nav.js?v=14"></script>
+<script src="js/paths-bg.js?v=14"></script>
+<script src="js/installers.js?v=14"></script>
+<script src="js/map.js?v=14"></script>
 </body>
 </html>

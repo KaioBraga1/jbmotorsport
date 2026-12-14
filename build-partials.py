@@ -24,6 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 ORDER = [
     ("index.html",             "nav.home"),
     ("zf8hp.html",             "nav.zf"),
+    ("integracao-can.html",    "nav.can"),
     ("servicos.html",          "nav.servicos"),
     ("projetos.html",          "nav.projetos"),
     ("monte-seu-projeto.html", "nav.monte"),
@@ -32,7 +33,7 @@ ORDER = [
     ("contato.html",           "nav.contato"),
 ]
 # links da barra do computador (os outros ficam no menu do celular e no rodapé)
-DESKTOP = ["zf8hp.html", "servicos.html", "projetos.html", "parceiros.html", "contato.html"]
+DESKTOP = ["zf8hp.html", "integracao-can.html", "servicos.html", "projetos.html", "parceiros.html", "contato.html"]
 
 
 def url(fname):
@@ -160,9 +161,17 @@ def footer():
       </div>
     </div>
   </div>
+  <nav class="f-links" aria-label="{T("footer.l.aria")}" data-i18n-attr="aria-label:footer.l.aria">
+    <a href="/faq" data-i18n="footer.l.faq">{T("footer.l.faq")}</a>
+    <a href="/privacidade" data-i18n="footer.l.priv">{T("footer.l.priv")}</a>
+    <a href="/termos-de-uso" data-i18n="footer.l.terms">{T("footer.l.terms")}</a>
+    <a href="/garantia" data-i18n="footer.l.warranty">{T("footer.l.warranty")}</a>
+    <a href="/termos-de-utilizacao" data-i18n="footer.l.use">{T("footer.l.use")}</a>
+    <a href="/recomendacoes-de-uso" data-i18n="footer.l.recs">{T("footer.l.recs")}</a>
+  </nav>
   <div class="f-legal">
-    <span>&copy; <span id="yr">2026</span> JB Motorsport · <span data-i18n="footer.hours">{T("footer.hours")}</span></span>
-    <span data-i18n="footer.credit">{T("footer.credit")}</span>
+    <span>&copy; <span id="yr">2026</span> JB Motorsport. <span data-i18n="footer.rights">{T("footer.rights")}</span> <span class="f-sep" aria-hidden="true">|</span> <span data-i18n="footer.dev">{T("footer.dev")}</span></span>
+    <span data-i18n="footer.hours">{T("footer.hours")}</span>
     <a href="#conteudo" data-i18n="footer.top">{T("footer.top")}</a>
   </div>
 </footer>
@@ -223,7 +232,8 @@ def sync_pt(html):
 
 
 # ---------------------------------------------------------------- principal
-for fname, _ in ORDER:
+EXTRA = [(f, None) for f in ("privacidade.html", "termos-de-uso.html", "garantia.html", "termos-de-utilizacao.html", "recomendacoes-de-uso.html")]
+for fname, _ in ORDER + EXTRA:
     path = ROOT / fname
     html = path.read_text(encoding="utf-8")
     html = re.sub(r"<!--#NAV#-->.*?<!--#/NAV#-->", "<!--#NAV#-->", html, flags=re.S)

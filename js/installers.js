@@ -20,8 +20,8 @@
     var list = window.BRANDS.installers || [];
     if (rows) {
       rows.innerHTML = list.map(function (b) {
-        var logo = b.logo ? '<img class="partner-logo" src="' + esc(b.logo) + '" alt="" loading="lazy">' : "";
-        return '<li><span class="nm">' + logo + esc(b.name) + '</span><span class="vl">' + esc(badge) + "</span></li>";
+        var inner = b.logo ? '<img src="' + esc(b.logo) + '" alt="' + esc(b.name) + '" loading="lazy" decoding="async">' : '<span>' + esc(b.name) + "</span>";
+        return '<li class="chip' + (b.logo ? " has-logo" : "") + '"' + (b.bg ? ' style="background:' + esc(b.bg) + '"' : "") + ">" + inner + "</li>";
       }).join("");
     }
     if (grid) {

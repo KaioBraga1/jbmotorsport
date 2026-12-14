@@ -10,6 +10,8 @@
 <meta name="description" content="Chicote automotivo sob medida, instalação de injeção programável, calibração em dinamômetro, diagnóstico elétrico e consultoria técnica para carros preparados. FuelTech, Link ECU, Haltech, MaxxECU, ECUMaster e ACES EFI.">
 <meta name="keywords" content="chicote automotivo sob medida, instalação de injeção programável, calibração de injeção, mapeamento em dinamômetro, diagnóstico elétrico automotivo, consultoria técnica preparação, FuelTech, Link ECU, Haltech, MaxxECU, ECUMaster, ACES EFI">
 <meta name="robots" content="index, follow">
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="Arujá, São Paulo">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="canonical" href="https://jbmotorsport.com.br/servicos">
@@ -25,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Hanken+Grotesk:wght@400;500&display=swap">
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/style.css?v=14">
 
 <script type="application/ld+json">
 {
@@ -41,7 +43,7 @@
 }
 </script>
 </head>
-<body>
+<body class="pg">
 
 <!--#NAV#-->
 <a class="sr-only" href="#conteudo" data-i18n="nav.skip">Pular para o conteúdo</a>
@@ -49,6 +51,7 @@
   <a href="/" class="brand" aria-label="JB Motorsport — página inicial" data-i18n-attr="aria-label:nav.homeAria"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span class="brand-text"><span class="brand-jb">JB Motorsport</span><span class="brand-sub" data-i18n="brand.slogan">CAR SWAP ENGINEERING</span></span></a>
   <nav class="nav-links" aria-label="Principal" data-i18n-attr="aria-label:nav.mainAria">
     <a href="/zf8hp" data-i18n="nav.zf">ZF8HP</a>
+    <a href="/integracao-can" data-i18n="nav.can">Integração CAN</a>
     <a href="/servicos" class="active" aria-current="page" data-i18n="nav.servicos">Serviços</a>
     <a href="/projetos" data-i18n="nav.projetos">Projetos</a>
     <a href="/parceiros" data-i18n="nav.parceiros">Parceiros</a>
@@ -68,6 +71,7 @@
   </div>
   <a class="mm-link" href="/" data-i18n="nav.home">Home</a>
   <a class="mm-link" href="/zf8hp" data-i18n="nav.zf">ZF8HP</a>
+  <a class="mm-link" href="/integracao-can" data-i18n="nav.can">Integração CAN</a>
   <a class="mm-link" href="/servicos" data-i18n="nav.servicos">Serviços</a>
   <a class="mm-link" href="/projetos" data-i18n="nav.projetos">Projetos</a>
   <a class="mm-link" href="/monte-seu-projeto" data-i18n="nav.monte">Monte seu Projeto</a>
@@ -86,22 +90,20 @@
 
 <main id="conteudo">
 
-<section class="page-head">
-  <div class="wrap">
-    <h1 data-i18n="servicos.01-servicos.02-servicos">Serviços</h1>
-    <p class="lead" data-i18n="servicos.01-servicos.03-da-bancada-ao">Da bancada ao motor rodando redondo. Cada serviço pode ser contratado separado ou dentro de um projeto completo de <strong>chicote sob medida</strong> e <strong>injeção programável</strong>.</p>
+<section class="hero hero-page" data-chapter="blue">
+  <h1 data-i18n="servicos.01-servicos.02-servicos">Serviços</h1>
+  <div class="hero-foot">
+    <p  data-i18n="servicos.01-servicos.03-da-bancada-ao">Da bancada ao motor rodando redondo. Cada serviço pode ser contratado separado ou dentro de um projeto completo de <strong>chicote sob medida</strong> e <strong>injeção programável</strong>.</p>
   </div>
 </section>
 
-<section class="section" style="padding-top:clamp(16px,4vw,32px);">
+<section class="chapter frame" data-chapter="dark">
   <div class="wrap">
-    <div class="grid-2">
+    <div class="sv-list">
 
-      <article class="card reveal">
-        <div class="icon-sq"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></div>
-        <h3 style="margin-top:16px;" data-i18n="servicos.02-chicote-automotivo.01-chicote-automotivo-sob">Chicote automotivo sob medida</h3>
-        <p class="mt-8" data-i18n="servicos.02-chicote-automotivo.02-construido-fio-a">Construído fio a fio para a sua configuração exata de motor, sensores e ECU. Sem gambiarra, sem emenda escondida e com cada via identificada.</p>
-        <ul class="spec-list mt-16">
+      <article class="sv-row rise">
+        <div class="sv-main"><h3>Chicote automotivo sob medida</h3><p data-i18n="servicos.02-chicote-automotivo.02-construido-fio-a">Construído fio a fio para a sua configuração exata de motor, sensores e ECU. Sem gambiarra, sem emenda escondida e com cada via identificada.</p></div>
+        <ul class="spec-list">
           <li data-i18n="servicos.02-chicote-automotivo.03-fio-txl-ou">Fio <b>TXL</b> ou <b>Tefzel</b> com bitola calculada por circuito</li>
           <li data-i18n="servicos.02-chicote-automotivo.04-conectores-deutsch-dt">Conectores <b>Deutsch DT/DTM</b> ou <b>Autosport AS</b></li>
           <li data-i18n="servicos.02-chicote-automotivo.05-protecao-dr-25">Proteção <b>DR-25</b> e termo-retrátil adesivo nas transições</li>
@@ -110,11 +112,9 @@
         </ul>
       </article>
 
-      <article class="card reveal">
-        <div class="icon-sq"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-        <h3 style="margin-top:16px;" data-i18n="servicos.02-chicote-automotivo.08-calibracao-de-injecao">Calibração de injeção programável</h3>
-        <p class="mt-8" data-i18n="servicos.02-chicote-automotivo.09-mapa-de-ignicao">Mapa de ignição e combustível ajustado ponto a ponto em dinamômetro, com log de validação — não com acerto genérico copiado de outro carro.</p>
-        <ul class="spec-list mt-16">
+      <article class="sv-row rise">
+        <div class="sv-main"><h3>Calibração de injeção programável</h3><p data-i18n="servicos.02-chicote-automotivo.09-mapa-de-ignicao">Mapa de ignição e combustível ajustado ponto a ponto em dinamômetro, com log de validação — não com acerto genérico copiado de outro carro.</p></div>
+        <ul class="spec-list">
           <li data-i18n="servicos.02-chicote-automotivo.10-fueltech-link-ecu"><b>FuelTech, Link ECU, Haltech, MaxxECU, ECUMaster, ACES EFI, MoTeC</b></li>
           <li data-i18n="servicos.02-chicote-automotivo.11-gasolina-etanol-metanol">Gasolina, etanol, metanol, flex e GNV</li>
           <li data-i18n="servicos.02-chicote-automotivo.12-marcha-lenta-partida">Marcha lenta, partida a frio, transição e alta carga</li>
@@ -123,11 +123,9 @@
         </ul>
       </article>
 
-      <article class="card reveal">
-        <div class="icon-sq"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5z"/><path d="M12 22V12M3 7l9 5 9-5"/></svg></div>
-        <h3 style="margin-top:16px;" data-i18n="servicos.02-chicote-automotivo.15-instalacao-completa-de">Instalação completa de injeção</h3>
-        <p class="mt-8" data-i18n="servicos.02-chicote-automotivo.16-montagem-de-ecu">Montagem de ECU, sensores, bicos injetores, bomba e comando de ignição com roteamento pensado contra calor, vibração e ruído elétrico.</p>
-        <ul class="spec-list mt-16">
+      <article class="sv-row rise">
+        <div class="sv-main"><h3>Instalação completa de injeção</h3><p data-i18n="servicos.02-chicote-automotivo.16-montagem-de-ecu">Montagem de ECU, sensores, bicos injetores, bomba e comando de ignição com roteamento pensado contra calor, vibração e ruído elétrico.</p></div>
+        <ul class="spec-list">
           <li data-i18n="servicos.02-chicote-automotivo.17-posicionamento-e-fixacao">Posicionamento e fixação da ECU longe de calor e água</li>
           <li data-i18n="servicos.02-chicote-automotivo.18-sensores-map-tps">Sensores MAP, TPS, IAT, CLT, CKP, CMP e wideband</li>
           <li data-i18n="servicos.02-chicote-automotivo.19-caixa-de-fusiveis">Caixa de fusíveis e relés selada ou <b>PDM</b></li>
@@ -135,11 +133,9 @@
         </ul>
       </article>
 
-      <article class="card reveal">
-        <div class="icon-sq"><svg viewBox="0 0 24 24"><path d="M11 4h2l7 7-9 9-7-7 7-7z"/><circle cx="9" cy="9" r="1.3"/></svg></div>
-        <h3 style="margin-top:16px;" data-i18n="servicos.02-chicote-automotivo.21-diagnostico-eletrico-automotivo">Diagnóstico elétrico automotivo</h3>
-        <p class="mt-8" data-i18n="servicos.02-chicote-automotivo.22-aquele-defeito-que">Aquele defeito que ninguém acha: motor que corta em alta, ECU que reseta, sensor que “enlouquece” do nada. A gente investiga com instrumento, não com tentativa.</p>
-        <ul class="spec-list mt-16">
+      <article class="sv-row rise">
+        <div class="sv-main"><h3>Diagnóstico elétrico automotivo</h3><p data-i18n="servicos.02-chicote-automotivo.22-aquele-defeito-que">Aquele defeito que ninguém acha: motor que corta em alta, ECU que reseta, sensor que “enlouquece” do nada. A gente investiga com instrumento, não com tentativa.</p></div>
+        <ul class="spec-list">
           <li data-i18n="servicos.02-chicote-automotivo.23-medicao-de-queda">Medição de queda de tensão sob carga real</li>
           <li data-i18n="servicos.02-chicote-automotivo.24-rastreio-de-aterramento">Rastreio de aterramento e massas mal distribuídas</li>
           <li data-i18n="servicos.02-chicote-automotivo.25-verificacao-de-sinal">Verificação de sinal de rotação e fase no osciloscópio</li>
@@ -147,22 +143,18 @@
         </ul>
       </article>
 
-      <article class="card reveal">
-        <div class="icon-sq"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg></div>
-        <h3 style="margin-top:16px;" data-i18n="servicos.02-chicote-automotivo.27-acompanhamento-em-dinamometro">Acompanhamento em dinamômetro</h3>
-        <p class="mt-8" data-i18n="servicos.02-chicote-automotivo.28-curva-de-potencia">Curva de potência e torque medida em bancada, com ajuste em tempo real conforme a resposta do motor — e comparativo antes/depois.</p>
-        <ul class="spec-list mt-16">
+      <article class="sv-row rise">
+        <div class="sv-main"><h3>Acompanhamento em dinamômetro</h3><p data-i18n="servicos.02-chicote-automotivo.28-curva-de-potencia">Curva de potência e torque medida em bancada, com ajuste em tempo real conforme a resposta do motor — e comparativo antes/depois.</p></div>
+        <ul class="spec-list">
           <li data-i18n="servicos.02-chicote-automotivo.29-validacao-de-lambda">Validação de lambda alvo em toda a faixa de carga</li>
           <li data-i18n="servicos.02-chicote-automotivo.30-ajuste-de-avanco">Ajuste de avanço com margem de segurança à detonação</li>
           <li data-i18n="servicos.02-chicote-automotivo.31-log-completo-da">Log completo da sessão entregue ao cliente</li>
         </ul>
       </article>
 
-      <article class="card reveal">
-        <div class="icon-sq"><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg></div>
-        <h3 style="margin-top:16px;" data-i18n="servicos.02-chicote-automotivo.32-consultoria-tecnica-de">Consultoria técnica de projeto</h3>
-        <p class="mt-8" data-i18n="servicos.02-chicote-automotivo.33-ajuda-para-planejar">Ajuda para planejar o projeto certo <em>antes</em> de comprar peça — evitando incompatibilidade, retrabalho e dinheiro jogado fora.</p>
-        <ul class="spec-list mt-16">
+      <article class="sv-row rise">
+        <div class="sv-main"><h3>Consultoria técnica de projeto</h3><p data-i18n="servicos.02-chicote-automotivo.33-ajuda-para-planejar">Ajuda para planejar o projeto certo <em>antes</em> de comprar peça — evitando incompatibilidade, retrabalho e dinheiro jogado fora.</p></div>
+        <ul class="spec-list">
           <li data-i18n="servicos.02-chicote-automotivo.34-escolha-da-injecao">Escolha da injeção programável conforme o objetivo</li>
           <li data-i18n="servicos.02-chicote-automotivo.35-dimensionamento-de-bicos">Dimensionamento de bicos, bomba e sensores</li>
           <li data-i18n="servicos.02-chicote-automotivo.36-viabilidade-de-motor">Viabilidade de <b>motor swap</b> e integração com câmbio e painel</li>
@@ -178,12 +170,13 @@
   </div>
 </section>
 
-<section class="section section-alt">
+<section class="chapter frame" data-chapter="paper">
   <div class="wrap narrow">
     <div class="reveal">
       <h2 data-i18n="servicos.03-injecoes-programaveisque.02-injecoes-programaveisque-atendemos">Injeções programáveis<br>que atendemos</h2>
       <p class="body-txt mt-16" data-i18n="servicos.03-injecoes-programaveisque.03-trabalhamos-com-as">Trabalhamos com as principais plataformas do mercado — <strong>FuelTech</strong> (FT450, FT550, FT600), <strong>Link ECU</strong> (G4X plug-in e wire-in), <strong>Haltech</strong> (Elite e Nexus), <strong>MaxxECU</strong>, <strong>ECUMaster</strong> (EMU Black e Classic) e <strong>ACES EFI</strong> (Jackpot e Killshot), além de <strong>MoTeC</strong> e <strong>Bosch Motorsport</strong> em projetos de competição.</p>
       <p class="body-txt mt-16" data-i18n="servicos.03-injecoes-programaveisque.04-a-escolha-certa">A escolha certa não é a mais cara: é a que atende o objetivo do carro, o número de sensores e as estratégias que você realmente vai usar. Se ainda não comprou a ECU, converse com a gente antes — essa decisão define o chicote inteiro.</p>
+      <ul id="installerRows" class="chips mt-24"></ul>
       <div class="btn-row">
         <a href="/monte-seu-projeto" class="btn btn-primary" data-i18n="servicos.03-injecoes-programaveisque.05-ver-os-niveis">Ver os níveis de projeto</a>
         <a href="#" class="btn btn-ghost" data-wa="Olá! Quero saber qual injeção programável faz sentido pro meu carro: " data-i18n="servicos.03-injecoes-programaveisque.06-perguntar-no-whatsapp" data-i18n-wa="servicos.whatsapp.01-ola-quero-saber">Perguntar no WhatsApp</a>
@@ -192,15 +185,11 @@
   </div>
 </section>
 
-<section class="section-tight">
-  <div class="wrap">
-    <div class="cta-band reveal">
-      <div style="max-width:460px;">
-        <h2 data-i18n="servicos.04-nao-sabe.01-nao-sabe-por">Não sabe por onde começar?</h2>
-        <p class="lead" data-i18n="servicos.04-nao-sabe.02-os-quatro-niveis">Os quatro níveis de projeto mostram exatamente o que entra em cada tipo de serviço — do carro de rua ao projeto exclusivo.</p>
-      </div>
-      <a href="/monte-seu-projeto" class="btn btn-primary btn-lg" data-i18n="servicos.04-nao-sabe.03-monte-seu-projeto">Monte seu Projeto →</a>
-    </div>
+<section class="close" data-chapter="blue" aria-labelledby="closeTitle">
+  <h2 id="closeTitle" data-i18n="servicos.04-nao-sabe.01-nao-sabe-por">Não sabe por onde começar?</h2>
+  <div class="close-foot">
+    <p data-i18n="servicos.04-nao-sabe.02-os-quatro-niveis">Os quatro níveis de projeto mostram exatamente o que entra em cada tipo de serviço — do carro de rua ao projeto exclusivo.</p>
+    <a href="/monte-seu-projeto" class="btn btn-night btn-lg" data-i18n="servicos.04-nao-sabe.03-monte-seu-projeto">Monte seu Projeto →</a>
   </div>
 </section>
 
@@ -242,9 +231,17 @@
       </div>
     </div>
   </div>
+  <nav class="f-links" aria-label="Informações legais" data-i18n-attr="aria-label:footer.l.aria">
+    <a href="/faq" data-i18n="footer.l.faq">FAQ</a>
+    <a href="/privacidade" data-i18n="footer.l.priv">Políticas de Privacidade</a>
+    <a href="/termos-de-uso" data-i18n="footer.l.terms">Termos e Condições de Uso do Site</a>
+    <a href="/garantia" data-i18n="footer.l.warranty">Termos de Garantia</a>
+    <a href="/termos-de-utilizacao" data-i18n="footer.l.use">Termos de Utilização dos Produtos e Serviços</a>
+    <a href="/recomendacoes-de-uso" data-i18n="footer.l.recs">Recomendações de Uso</a>
+  </nav>
   <div class="f-legal">
-    <span>&copy; <span id="yr">2026</span> JB Motorsport · <span data-i18n="footer.hours">Seg a sex 08h–18h · Sáb 08h–12h<br>Atendimento com agendamento.</span></span>
-    <span data-i18n="footer.credit">Foto das engrenagens planetárias: Daderot, CC0, via Wikimedia Commons.</span>
+    <span>&copy; <span id="yr">2026</span> JB Motorsport. <span data-i18n="footer.rights">Todos os direitos reservados.</span> <span class="f-sep" aria-hidden="true">|</span> <span data-i18n="footer.dev">Desenvolvido por Osten</span></span>
+    <span data-i18n="footer.hours">Seg a sex 08h–18h · Sáb 08h–12h<br>Atendimento com agendamento.</span>
     <a href="#conteudo" data-i18n="footer.top">Voltar ao topo</a>
   </div>
 </footer>
@@ -254,11 +251,13 @@
 <!--#/FOOTER#-->
 
 <!-- Textos e marcas editáveis: content/pt.js, content/en.js, content/brands.js -->
-<script src="content/pt.js?v=5"></script>
-<script src="content/en.js?v=5"></script>
-<script src="content/brands.js?v=5"></script>
-<script src="js/i18n.js?v=5"></script>
-<script src="js/site.js?v=5"></script>
-<script src="js/nav.js?v=5"></script>
+<script src="content/pt.js?v=14"></script>
+<script src="content/en.js?v=14"></script>
+<script src="content/brands.js?v=14"></script>
+<script src="js/i18n.js?v=14"></script>
+<script src="js/site.js?v=14"></script>
+<script src="js/nav.js?v=14"></script>
+<script src="js/paths-bg.js?v=14"></script>
+<script src="js/installers.js?v=14"></script>
 </body>
 </html>
